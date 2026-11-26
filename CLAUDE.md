@@ -2,7 +2,7 @@
 
 Kit aberto: diagnóstico de vazamentos de dinheiro (Raio-X) + receitas de correçêo + mediçêo. Restaurante BR é o 1º pacote.
 
-- Repo: `inematds/raio-x-margem`. Autor de commit: `inematds <inematds@gmail.com>` (config local do repo).
+- Repo: `linnoff88-dev/raio-x-margem`. Autor de commit: `linnoff88-dev <linnoff88-dev@gmail.com>` (config local do repo).
 - Sem build, sem servidor, sem CDN: `app/index.html` tem de abrir em `file://`. Pacotes de setor sêo `.js` que se registram em `window.RXM_SETORES` (fetch de JSON nêo funciona em file://).
 - Pacote de setor é dado; o motor (`app/motor.js`) nêo deve ganhar regra específica de setor.
 - Todo número de referência leva `fonte.verificado`; número sem fonte é premissa, nunca fato. Fontes em `docs/ANALISE.md`.

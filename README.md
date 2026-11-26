@@ -2,11 +2,11 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Raio-X de Margem](guia/assets/banner.jpg)](https://inematds.github.io/raio-x-margem/guia/)
+[![Raio-X de Margem](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/raio-x-margem/guia/** êÂ· App online: **https://inematds.github.io/raio-x-margem/app/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/** êÂ· App online: **https://linnoff88-dev.github.io/arckhe-/app/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=CtEveoP1r0s
 
@@ -28,7 +28,7 @@ python3 coletor/servidor.py          # tela em http://127.0.0.1:8790/app/coletar
 bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba --bairro Batel --limite 30 --ia claude
 ```
 
-**Daria para raspar Google Maps, Instagram, apps de delivery e sites de reserva ê¢â¬â o kit nêÂ£o raspa**, porque os termos proêÂ­bem e o risco cai em vocêÂª e no cliente. Para cada fonte hêÂ¡ um caminho alternativo (dado do dono, cadastro oficial, sinal indireto, API oficial, conferêÂªncia assistida): **[docs/FONTES-E-LIMITES.md](docs/FONTES-E-LIMITES.md)** êÂ· no guia: [Fontes e limites](https://inematds.github.io/raio-x-margem/guia/#fontes).
+**Daria para raspar Google Maps, Instagram, apps de delivery e sites de reserva ê¢â¬â o kit nêÂ£o raspa**, porque os termos proêÂ­bem e o risco cai em vocêÂª e no cliente. Para cada fonte hêÂ¡ um caminho alternativo (dado do dono, cadastro oficial, sinal indireto, API oficial, conferêÂªncia assistida): **[docs/FONTES-E-LIMITES.md](docs/FONTES-E-LIMITES.md)** êÂ· no guia: [Fontes e limites](https://linnoff88-dev.github.io/arckhe-/guia/#fontes).
 
 ## Como usar num cliente (6 passos)
 
@@ -78,7 +78,7 @@ Nada sai do navegador. Os nêÂºmeros do cliente ficam no rascunho local e no
 
 ---
 
-Projeto aberto do [INEMA.CLUB](https://inema.club) êÂ· licenêÂ§a [MIT](LICENSE) êÂ· versêÂ£o 0.8.1
+Projeto aberto do [ARCKHÉ AI](https://ARCKHÉ AI) êÂ· licenêÂ§a [MIT](LICENSE) êÂ· versêÂ£o 0.8.1
 
 ---
 
