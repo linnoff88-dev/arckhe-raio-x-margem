@@ -5,8 +5,8 @@ Uso:
   python3 coletor/servidor.py              → http://127.0.0.1:8790/app/coletar.html
   python3 coletor/servidor.py --porta 8791
 
-Só escuta em 127.0.0.1 (nunca na rede). Um coleta por vez (Overpass e Firecrawl não
-gostam de rajada). Os campos são validados e o comando é montado como lista de
+Só escuta em 127.0.0.1 (nunca na rede). Um coleta por vez (Overpass e Firecrawl nêo
+gostam de rajada). Os campos sêo validados e o comando é montado como lista de
 argumentos — nada passa por shell.
 """
 import argparse
@@ -122,12 +122,12 @@ class Tratador(http.server.SimpleHTTPRequestHandler):
         m = re.fullmatch(r"/api/trabalhos/([0-9a-f]{10})", self.path)
         if m:
             e = estado(m.group(1))
-            return self._json(200, e) if e else self._json(404, {"erro": "trabalho não encontrado"})
+            return self._json(200, e) if e else self._json(404, {"erro": "trabalho nêo encontrado"})
         return super().do_GET()
 
     def do_POST(self):
         if self.path != "/api/coletar":
-            return self._json(404, {"erro": "rota não encontrada"})
+            return self._json(404, {"erro": "rota nêo encontrada"})
         try:
             n = int(self.headers.get("Content-Length", "0"))
             if n > 10000:

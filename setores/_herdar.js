@@ -9,10 +9,10 @@
  *  - listas com id (grupos, entradas, vazamentos, cacador.sinais/criterios/alertas)
  *    juntam por id: item com mesmo id é mesclado campo a campo, id novo entra no fim;
  *  - perfil.remover = { entradas: [...], vazamentos: [...], ... } tira itens da base;
- *  - objetos (receitas, cacador.textos, cacador.potencial) são mesclados;
+ *  - objetos (receitas, cacador.textos, cacador.potencial) sêo mesclados;
  *  - perfil.termos = { cliente: 'paciente', ... } troca {cliente}/{Cliente} em todos
- *    os textos (o que não estiver em termos usa base.termos);
- *  - herdar(base, perfil, { resolver: false }) não troca os termos (base para outro perfil).
+ *    os textos (o que nêo estiver em termos usa base.termos);
+ *  - herdar(base, perfil, { resolver: false }) nêo troca os termos (base para outro perfil).
  */
 (function (g) {
   var LISTAS = ['grupos', 'entradas', 'vazamentos'];
@@ -67,7 +67,7 @@
     LISTAS_CACADOR.forEach(function (k) { p.cacador[k] = juntarPorId(bc[k], pc[k], (rem.cacador || {})[k]); });
     p.cacador.textos = Object.assign({}, copiar(bc.textos || {}), copiar(pc.textos || {}));
     p.cacador.potencial = Object.assign({}, copiar(bc.potencial || {}), copiar(pc.potencial || {}));
-    // vazamento que perdeu entrada ou receita por remoção é erro do perfil: o teste de integridade acusa
+    // vazamento que perdeu entrada ou receita por remoçêo é erro do perfil: o teste de integridade acusa
     var termos = Object.assign({}, base.termos || {}, perfil.termos || {});
     p.termos = termos;
     if (perfil.id !== base.id) p.base = base.id;

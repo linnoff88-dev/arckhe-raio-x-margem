@@ -1,5 +1,5 @@
 /*
- * Motor do Painel de Recuperação — compara cada mês com a base (diagnóstico do Raio-X).
+ * Motor do Painel de Recuperaçêo — compara cada mês com a base (diagnóstico do Raio-X).
  * Roda no navegador (window.RXP) e no Node (require) para os testes. Usa o motor do Raio-X.
  *
  * Arquivo de acompanhamento:
@@ -65,7 +65,7 @@
     });
   }
 
-  // Bônus por resultado: só sobre vazamentos marcados como atribuíveis (ex.: taxa de cartão).
+  // Bônus por resultado: só sobre vazamentos marcados como atribuíveis (ex.: taxa de cartêo).
   function bonus(comparacao, idsAtribuiveis, pct) {
     var base = comparacao.itens.filter(function (x) { return idsAtribuiveis.indexOf(x.id) >= 0 && x.recuperado > 0; })
       .reduce(function (s, x) { return s + x.recuperado; }, 0);

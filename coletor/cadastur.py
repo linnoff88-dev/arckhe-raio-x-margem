@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lista meios de hospedagem de municípios pelo Cadastur (Ministério do Turismo).
 
-Dados abertos, licença ODbL (atribuição: "Cadastur — Ministério do Turismo").
+Dados abertos, licença ODbL (atribuiçêo: "Cadastur — Ministério do Turismo").
 Página: https://dados.turismo.gov.br/dataset/meios-de-hospedagem (XLSX trimestral).
 
 Uso:
@@ -10,7 +10,7 @@ Uso:
   (sem --arquivo, baixa o XLSX mais recente do portal)
 
 LGPD: descarta na leitura CPF, nome do responsável e todos os e-mails.
-Lê XLSX só com a biblioteca padrão (sem openpyxl).
+Lê XLSX só com a biblioteca padrêo (sem openpyxl).
 """
 import argparse
 import json
@@ -100,7 +100,7 @@ def numero(v):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--arquivo", help="XLSX já baixado (senão baixa o mais recente)")
+    ap.add_argument("--arquivo", help="XLSX já baixado (senêo baixa o mais recente)")
     ap.add_argument("--uf", required=True)
     ap.add_argument("--municipios", required=True, help="nomes separados por vírgula")
     ap.add_argument("--saida", required=True)
@@ -121,7 +121,7 @@ def main():
     for l in linhas:
         if normalizar(campo(l, "UF")) != normalizar(a.uf) or normalizar(campo(l, "Município")) not in alvos:
             continue
-        cnpj = re.sub(r"\D", "", campo(l, "Número de Inscrição do CNPJ")).zfill(14)
+        cnpj = re.sub(r"\D", "", campo(l, "Número de Inscriçêo do CNPJ")).zfill(14)
         p = porte(campo(l, "Porte"))
         nome = campo(l, "Nome Fantasia").strip() or ("" if p == "MEI" else campo(l, "Nome da Pessoa Jurídica"))
         if not nome:
@@ -145,7 +145,7 @@ def main():
             "uhs": numero(campo(l, "Unidade Habitacionais")),
             "leitos": numero(campo(l, "Leitos")),
             "idiomas": campo(l, "Idiomas") or None,
-            "situacao_cadastur": campo(l, "Situação Cadastral") or None,
+            "situacao_cadastur": campo(l, "Situaçêo Cadastral") or None,
             "abertura": campo(l, "Data de Abertura") or None,
             "fontes": ["cadastur"],
         })

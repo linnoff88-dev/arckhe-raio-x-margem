@@ -8,7 +8,7 @@ preenche os sinais (pedido próprio, WhatsApp manual, fidelidade, marketplace).
   3. Regras simples marcam os sinais com evidência.
   4. Opcional: IA pela ASSINATURA (claude -p ou codex exec) revisa os sinais.
 
-Instagram e marketplace NÃO são raspados (termos proíbem): só se registra o que
+Instagram e marketplace NêO sêo raspados (termos proíbem): só se registra o que
 aparece no site do restaurante ou no resultado de busca, para conferência manual.
 
 Uso:
@@ -174,7 +174,7 @@ def baixar(url, cache, robots_cache):
             rp.parse([])  # sem robots.txt = permitido
         robots_cache[raiz] = rp
     if not robots_cache[raiz].can_fetch(USER_AGENT, url):
-        return cache.put("pagina:" + url, {"erro": "robots.txt não permite"})
+        return cache.put("pagina:" + url, {"erro": "robots.txt nêo permite"})
     try:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "pt-BR"})
         with urllib.request.urlopen(req, timeout=20) as r:
@@ -221,17 +221,17 @@ def regras(paginas):
         ev["pedido_proprio"] = "Site: " + ", ".join(pp + pt[:2])
     else:
         s["pedido_proprio"] = False
-        ev["pedido_proprio"] = "Não achei pedido online no site (só " + str(len(paginas)) + " página(s) lida(s))"
+        ev["pedido_proprio"] = "Nêo achei pedido online no site (só " + str(len(paginas)) + " página(s) lida(s))"
     wa = any(("wa.me" in l or "whatsapp.com/send" in l or "api.whatsapp.com" in l) for l in links)
     if wa and not s.get("pedido_proprio"):
         s["whatsapp_manual"] = True
-        ev["whatsapp_manual"] = "Site manda para WhatsApp e não tem pedido online"
+        ev["whatsapp_manual"] = "Site manda para WhatsApp e nêo tem pedido online"
     elif s.get("pedido_proprio"):
         s["whatsapp_manual"] = False
         ev["whatsapp_manual"] = "Tem pedido online"
     fd = [t for t in FIDELIDADE if t in texto]
     s["fidelidade"] = bool(fd)
-    ev["fidelidade"] = ("Site menciona: " + ", ".join(fd[:3])) if fd else "Não achei fidelidade/clube no site"
+    ev["fidelidade"] = ("Site menciona: " + ", ".join(fd[:3])) if fd else "Nêo achei fidelidade/clube no site"
     insta = next((m.group(1) for l in links for m in [re.match(r"https?://(?:www\.)?instagram\.com/([A-Za-z0-9_.]+)", l)]
                   if m and m.group(1) not in ("p", "reel", "explore", "accounts")), None)
     return s, ev, insta
@@ -240,7 +240,7 @@ def regras(paginas):
 PROMPT_IA = """Você avalia o site de um {tipo} para um consultor. Responda SÓ um JSON, sem texto fora dele:
 {{"pedido_proprio": true|false|null, "whatsapp_manual": true|false|null, "fidelidade": true|false|null,
   "marketplace": true|false|null, "porque": {{"pedido_proprio": "...", "whatsapp_manual": "...", "fidelidade": "...", "marketplace": "..."}}}}
-Definições: {definicoes} Use null quando o texto não permitir concluir. "porque" em até 15 palavras, PT-BR.
+Definições: {definicoes} Use null quando o texto nêo permitir concluir. "porque" em até 15 palavras, PT-BR.
 
 Nome: {nome}
 Regras automáticas já marcaram: {regras}
@@ -248,8 +248,8 @@ Links do site (amostra): {links}
 Texto do site (amostra): {texto}
 """
 
-DEFINICOES = ("pedido_proprio = há pedido online do próprio restaurante (cardápio com carrinho/checkout, ainda que de um SaaS) — reserva de mesa NÃO conta. "
-              "whatsapp_manual = pedidos de delivery são feitos mandando mensagem no WhatsApp, sem carrinho. fidelidade = programa de pontos/clube/cashback. "
+DEFINICOES = ("pedido_proprio = há pedido online do próprio restaurante (cardápio com carrinho/checkout, ainda que de um SaaS) — reserva de mesa NêO conta. "
+              "whatsapp_manual = pedidos de delivery sêo feitos mandando mensagem no WhatsApp, sem carrinho. fidelidade = programa de pontos/clube/cashback. "
               "marketplace = o restaurante divulga iFood/99Food/Keeta/Rappi.")
 TIPO = "restaurante"
 
@@ -267,7 +267,7 @@ SETORES = {
         "FIDELIDADE": ["fidelidade", "programa de pontos", "acumule pontos", "clube de vantagens", "hóspede frequente",
                        "hospede frequente", "member", "membro", "cashback", "rewards"],
         "TIPO": "hotel ou pousada",
-        "DEFINICOES": ("pedido_proprio = o site tem MOTOR DE RESERVA direta (escolher datas, ver tarifa e reservar/pagar no próprio site, ainda que de um fornecedor como Omnibees/HSystem/Silbeck) — formulário de contato ou link para Booking NÃO conta. "
+        "DEFINICOES": ("pedido_proprio = o site tem MOTOR DE RESERVA direta (escolher datas, ver tarifa e reservar/pagar no próprio site, ainda que de um fornecedor como Omnibees/HSystem/Silbeck) — formulário de contato ou link para Booking NêO conta. "
                        "whatsapp_manual = a reserva direta é feita mandando mensagem no WhatsApp/e-mail, sem motor. "
                        "fidelidade = programa de hóspede frequente, pontos, clube ou tarifa de membro. "
                        "marketplace = o site divulga Booking/Expedia/Decolar/Airbnb/Hurb."),
@@ -282,8 +282,8 @@ SETORES = {
                          "agende seu horário", "agende seu horario", "agendar horário", "agendar horario"],
         "FIDELIDADE": ["clube de assinatura", "assinatura mensal", "plano mensal", "clube do", "fidelidade", "cashback",
                        "plano de tratamento mensal", "assine"],
-        "TIPO": "clínica, consultório, salão ou barbearia",
-        "DEFINICOES": ("pedido_proprio = o site permite AGENDAR ONLINE (escolher dia e horário e confirmar), ainda que por Doctoralia/Booksy/Trinks — formulário de contato NÃO conta. "
+        "TIPO": "clínica, consultório, salêo ou barbearia",
+        "DEFINICOES": ("pedido_proprio = o site permite AGENDAR ONLINE (escolher dia e horário e confirmar), ainda que por Doctoralia/Booksy/Trinks — formulário de contato NêO conta. "
                        "whatsapp_manual = para marcar é preciso mandar mensagem no WhatsApp ou ligar, sem agenda online. "
                        "fidelidade = clube/assinatura mensal, plano de cuidado contínuo ou programa de fidelidade. "
                        "marketplace = o site divulga perfil em Doctoralia/BoaConsulta/Booksy/Trinks."),
@@ -292,7 +292,7 @@ SETORES = {
 
 
 def usar_setor(nome):
-    """Troca as listas globais pelo vocabulário do setor (alimentação é o padrão)."""
+    """Troca as listas globais pelo vocabulário do setor (alimentaçêo é o padrêo)."""
     conf = SETORES.get(nome)
     if conf:
         globals().update(conf)
@@ -326,7 +326,7 @@ def main():
     ap.add_argument("--entrada", required=True)
     ap.add_argument("--saida", required=True)
     ap.add_argument("--limite", type=int, default=30, help="quantos leads processar (ordem do arquivo)")
-    ap.add_argument("--buscar", choices=["firecrawl"], help="buscar site/Instagram de quem não tem site")
+    ap.add_argument("--buscar", choices=["firecrawl"], help="buscar site/Instagram de quem nêo tem site")
     ap.add_argument("--max-buscas", type=int, default=30)
     ap.add_argument("--intervalo-busca", type=float, default=INTERVALO_BUSCA, help="segundos entre buscas (429 no plano gratuito)")
     ap.add_argument("--confirmar", action="store_true", help="sem isto, só mostra a estimativa de crédito")
@@ -354,7 +354,7 @@ def main():
             return
         chave_api = ler_env(a.env, "FIRECRAWL_API_KEY")
         if not chave_api:
-            raise SystemExit("FIRECRAWL_API_KEY não encontrada (variável de ambiente ou --env).")
+            raise SystemExit("FIRECRAWL_API_KEY nêo encontrada (variável de ambiente ou --env).")
 
     buscas = 0
     for i, l in enumerate(alvo, 1):
@@ -383,7 +383,7 @@ def main():
             continue
         paginas, erro = ler_site(l["site"], cache, robots)
         if erro:
-            l["evidencias"]["site"] = "Site não lido: " + erro
+            l["evidencias"]["site"] = "Site nêo lido: " + erro
             continue
         sinais, ev, insta = regras(paginas)
         if insta and not l.get("instagram"):
@@ -414,7 +414,7 @@ def main():
                 for k in ("pedido_proprio", "whatsapp_manual", "fidelidade"):
                     l["sinais"].pop(k, None)
                     l["evidencias"].pop(k, None)
-                l["evidencias"]["site"] = f"Site compartilhado por {len(ls)} leads ({site}) — conferir à mão"
+                l["evidencias"]["site"] = f"Site compartilhado por {len(ls)} leads ({site}) — conferir à mêo"
                 if "site" in l["fontes"]:
                     l["fontes"].remove("site")
             log(f"  site compartilhado descartado: {site} ({len(ls)} leads)")

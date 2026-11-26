@@ -2,7 +2,7 @@
 """Lista estabelecimentos de um setor numa cidade ou bairro pelo OpenStreetMap (Overpass).
 
 Dados do OpenStreetMap: © colaboradores do OpenStreetMap, licença ODbL
-(https://www.openstreetmap.org/copyright) — reuso livre com atribuição.
+(https://www.openstreetmap.org/copyright) — reuso livre com atribuiçêo.
 
 Uso:
   python3 coletor/osm.py --cidade Curitiba --bairro Batel --saida dados/osm-batel.json
@@ -55,7 +55,7 @@ def consultar(consulta, tentativas=3):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 return json.load(r)
-        except Exception as e:  # 429/504 são comuns no Overpass público
+        except Exception as e:  # 429/504 sêo comuns no Overpass público
             if i == tentativas - 1:
                 raise
             espera = 20 * (i + 1)

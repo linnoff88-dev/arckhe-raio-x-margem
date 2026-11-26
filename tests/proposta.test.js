@@ -18,15 +18,15 @@ const valores = {
 test('escopo agrupa as prioridades por módulo, o mais rápido primeiro', () => {
   const p = RXPR.montar(restaurante, valores);
   perto(p.perda, 14700);
-  // recuperável: pagamentos 2100×70% + marketplace 5200×40% + retenção 3600×50% + desperdício 3800×40%
+  // recuperável: pagamentos 2100×70% + marketplace 5200×40% + retençêo 3600×50% + desperdício 3800×40%
   perto(p.recuperavel, 1470 + 2080 + 1800 + 1520);
   assert.equal(p.modulos[0].id, 'cobranca', 'cobrança (2 semanas) vem primeiro');
-  assert.ok(p.modulos.some((m) => m.id === 'processo-interno'), 'desperdício não tem receita de software');
+  assert.ok(p.modulos.some((m) => m.id === 'processo-interno'), 'desperdício nêo tem receita de software');
   assert.deepEqual(p.atribuiveis, ['pagamentos']);
   assert.equal(p.medicao.length, 4);
 });
 
-test('a sugestão sempre respeita o teto de 1/3', () => {
+test('a sugestêo sempre respeita o teto de 1/3', () => {
   for (const [pac, v] of [[restaurante, valores], [restaurante, exemplo(restaurante)], [hotel, exemplo(hotel)]]) {
     const p = RXPR.montar(pac, v);
     const a = RXPR.avaliar(p);
@@ -35,7 +35,7 @@ test('a sugestão sempre respeita o teto de 1/3', () => {
   }
 });
 
-test('avaliar: conta à mão e seleção parcial de módulos', () => {
+test('avaliar: conta à mêo e seleçêo parcial de módulos', () => {
   const p = { mensalidade: 900, modulos: [{ id: 'a', preco: 1500, recuperavel: 2000 }, { id: 'b', preco: 3000, recuperavel: 1500 }] };
   const a = RXPR.avaliar(p);
   perto(a.implantacao, 4500);

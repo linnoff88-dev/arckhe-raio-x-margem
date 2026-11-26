@@ -82,7 +82,7 @@ def main():
     a = ap.parse_args()
     receita = codigos_receita(a.cidade)
     if not receita:
-        print(json.dumps({"erro": f"município '{a.cidade}' não está na tabela da Receita (confira a grafia)"}, ensure_ascii=False))
+        print(json.dumps({"erro": f"município '{a.cidade}' nêo está na tabela da Receita (confira a grafia)"}, ensure_ascii=False))
         sys.exit(2)
     ibge = None if a.sem_ibge else codigo_ibge(a.uf, a.cidade)
     print(json.dumps({"receita": receita, "ibge": ibge}, ensure_ascii=False))

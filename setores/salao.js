@@ -1,11 +1,11 @@
 /*
- * Perfil: SALÃO DE BELEZA / BARBEARIA / ESTÉTICA (não médica).
+ * Perfil: SALêO DE BELEZA / BARBEARIA / ESTÉTICA (nêo médica).
  * Herda de setores/servicos.js. Análise em docs/setores/servicos.md.
  *
  * Diferenças da base:
  *  - retorno no ciclo (2–4 semanas na barbearia) é o vazamento nº 1
- *  - comissão do profissional (40–50%) derruba a margem de contribuição
- *  - plano/clube de assinatura (Pix Automático ou cartão) pesa mais no Caçador
+ *  - comissêo do profissional (40–50%) derruba a margem de contribuiçêo
+ *  - plano/clube de assinatura (Pix Automático ou cartêo) pesa mais no Caçador
  *  - Booksy/Trinks/AppBarber cobram mensalidade no Brasil (Booksy isentou o Boost
  *    aqui): vazamento "plataforma" zerado no exemplo
  *  - adicional = produto para casa (home care) e serviço complementar
@@ -17,14 +17,14 @@
 
   var pacote = herdar(base, {
     id: 'salao',
-    nome: 'Salão / barbearia / estética',
+    nome: 'Salêo / barbearia / estética',
     versao: '0.1.0',
     termos: { plataforma: 'app de agendamento (Booksy, Trinks, AppBarber)' },
     entradas: [
       { id: 'faturamento', exemplo: 70000 },
       { id: 'atendimentos_mes', exemplo: 900 },
       { id: 'ticket_medio', exemplo: 80 },
-      { id: 'margem_contrib_pct', exemplo: 45, ajuda: 'Comissão do profissional (muitas vezes 40–50%) e produto usado saem da margem.' },
+      { id: 'margem_contrib_pct', exemplo: 45, ajuda: 'Comissêo do profissional (muitas vezes 40–50%) e produto usado saem da margem.' },
       { id: 'falta_pct', exemplo: 12, ajuda: 'Referência dos EUA: barbearias ~14%, salões ~17% (fornecedor). Meça na sua agenda.' },
       { id: 'falta_meta_pct', exemplo: 6 },
       { id: 'horas_disponiveis_mes', exemplo: 1200 },
@@ -46,8 +46,8 @@
     ],
     vazamentos: [
       { id: 'retorno', recuperavel_pct: 50, dificuldade: 1, prazo_semanas: 3,
-        fonte: { texto: 'Janela de convite 7–20 dias (Trinks, fornecedor). Sem dado brasileiro de quantos não voltam: medir na agenda.', verificado: false } },
-      { id: 'faltas', fonte: { texto: 'Faltas 14% barbearia / 17% salão são dados dos EUA (Mangomint 2024, via fornecedor). Medir na agenda.', verificado: false } }
+        fonte: { texto: 'Janela de convite 7–20 dias (Trinks, fornecedor). Sem dado brasileiro de quantos nêo voltam: medir na agenda.', verificado: false } },
+      { id: 'faltas', fonte: { texto: 'Faltas 14% barbearia / 17% salêo sêo dados dos EUA (Mangomint 2024, via fornecedor). Medir na agenda.', verificado: false } }
     ],
     cacador: {
       cnaes: ['9602501', '9602502', '9609201'],
@@ -65,7 +65,7 @@
       conferir: [
         { rotulo: 'Booksy / Trinks', busca: '{nome} {cidade} booksy OR trinks OR appbarber' }
       ],
-      abordagem: 'Pelo que vi, a agenda depende de alguém marcando à mão e ninguém chama o cliente de volta no ciclo — é aí que o salão perde mais dinheiro.'
+      abordagem: 'Pelo que vi, a agenda depende de alguém marcando à mêo e ninguém chama o cliente de volta no ciclo — é aí que o salêo perde mais dinheiro.'
     }
   });
 

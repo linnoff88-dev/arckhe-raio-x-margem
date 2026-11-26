@@ -1,4 +1,4 @@
-# Encontre clientes que estão perdendo dinheiro — Estudo de caso: restaurantes no Brasil
+# Encontre clientes que estêo perdendo dinheiro — Estudo de caso: restaurantes no Brasil
 
 ## A tese
 
@@ -6,7 +6,7 @@ A ideia funciona muito bem no Brasil, talvez até melhor do que no exemplo canad
 
 Mas eu mudaria uma coisa importante:
 
-> **No Brasil, eu não venderia “um aplicativo para restaurante”.  
+> **No Brasil, eu nêo venderia “um aplicativo para restaurante”.  
 > Eu venderia “um sistema para recuperar margem e transformar clientes do marketplace em clientes recorrentes do restaurante”.**
 
 Isso muda completamente a proposta.
@@ -27,7 +27,7 @@ Em determinadas operações, algo próximo de um quarto do valor do pedido pode 
 - logística
 - demais despesas
 
-Ao mesmo tempo, muitos restaurantes trabalham com margens pequenas e têm dificuldade para repassar inflação e aumento de custos ao consumidor.
+Ao mesmo tempo, muitos restaurantes trabalham com margens pequenas e têm dificuldade para repassar inflaçêo e aumento de custos ao consumidor.
 
 Isso cria exatamente o perfil de cliente mais interessante:
 
@@ -41,11 +41,11 @@ No Brasil, o WhatsApp muda completamente o jogo.
 
 Muitos restaurantes já recebem pedidos diretamente pelo WhatsApp, enquanto uma parcela menor possui aplicativo ou site próprio estruturado.
 
-Por isso, eu não começaria tentando convencer o restaurante a instalar outro aplicativo no celular do consumidor.
+Por isso, eu nêo começaria tentando convencer o restaurante a instalar outro aplicativo no celular do consumidor.
 
 Eu faria:
 
-**Instagram / Google → WhatsApp → cardápio próprio → PIX/cartão → pedido → CRM → fidelidade → recompra.**
+**Instagram / Google → WhatsApp → cardápio próprio → PIX/cartêo → pedido → CRM → fidelidade → recompra.**
 
 O app pode vir depois.
 
@@ -53,7 +53,7 @@ O app pode vir depois.
 
 # A oportunidade de IA
 
-O produto não deveria ser vendido como:
+O produto nêo deveria ser vendido como:
 
 > “Faço um aplicativo para o seu restaurante.”
 
@@ -66,35 +66,35 @@ O sistema poderia incluir:
 1. Cardápio próprio
 2. Pedido pelo WhatsApp
 3. Agente de IA respondendo automaticamente
-4. PIX e cartão
-5. Integração com entregadores
+4. PIX e cartêo
+5. Integraçêo com entregadores
 6. CRM
 7. Histórico dos clientes
 8. Fidelidade, cashback ou pontos
 9. Cupons
-10. Recuperação de clientes inativos
+10. Recuperaçêo de clientes inativos
 11. Campanhas automáticas
-12. Previsão de demanda
-13. Recomendação de produtos
+12. Previsêo de demanda
+13. Recomendaçêo de produtos
 14. Upsell automático
-15. Dashboard mostrando quanto deixou de ser pago em comissão
+15. Dashboard mostrando quanto deixou de ser pago em comissêo
 
 ---
 
 # O erro seria dizer: “abandone o marketplace”
 
-Não é essa a melhor estratégia.
+Nêo é essa a melhor estratégia.
 
 O marketplace tem algo extremamente valioso:
 
-**aquisição de clientes.**
+**aquisiçêo de clientes.**
 
-Ele apresenta o restaurante para pessoas que ainda não conhecem a marca.
+Ele apresenta o restaurante para pessoas que ainda nêo conhecem a marca.
 
 Por isso, a estratégia mais forte é:
 
-**marketplace = aquisição**  
-**canal próprio = retenção**
+**marketplace = aquisiçêo**  
+**canal próprio = retençêo**
 
 Ou:
 
@@ -129,7 +129,7 @@ O argumento comercial passa a ser:
 
 > **“Vou identificar quanto dinheiro você perde hoje e construir um canal para recuperar parte dele.”**
 
-Não:
+Nêo:
 
 > “Eu faço aplicativos.”
 
@@ -137,7 +137,7 @@ Não:
 
 # O mercado de delivery brasileiro está mudando
 
-O Brasil voltou a ter mais competição entre plataformas de delivery.
+O Brasil voltou a ter mais competiçêo entre plataformas de delivery.
 
 Além do iFood, existem movimentos de empresas como:
 
@@ -145,17 +145,17 @@ Além do iFood, existem movimentos de empresas como:
 - 99Food
 - Keeta
 
-Essa competição pode reduzir alguns custos no curto prazo, mas reforça uma tese importante:
+Essa competiçêo pode reduzir alguns custos no curto prazo, mas reforça uma tese importante:
 
-> **O restaurante não deveria entregar todo o relacionamento com o cliente para uma única plataforma.**
+> **O restaurante nêo deveria entregar todo o relacionamento com o cliente para uma única plataforma.**
 
 ---
 
 # Agente Caçador de Margem
 
-Aqui está uma aplicação muito interessante para IA.
+Aqui está uma aplicaçêo muito interessante para IA.
 
-Em vez de procurar empresas que querem “usar IA”, procure empresas que estão perdendo dinheiro.
+Em vez de procurar empresas que querem “usar IA”, procure empresas que estêo perdendo dinheiro.
 
 Um agente pode analisar:
 
@@ -170,9 +170,9 @@ Um agente pode analisar:
 - existência de CRM
 - existência de canal próprio
 
-O padrão ideal de lead seria:
+O padrêo ideal de lead seria:
 
-**boa avaliação + muitos clientes + operação saudável + dependência de intermediário + canal próprio ruim ou inexistente.**
+**boa avaliaçêo + muitos clientes + operaçêo saudável + dependência de intermediário + canal próprio ruim ou inexistente.**
 
 Exemplo:
 
@@ -189,7 +189,7 @@ Exemplo:
 
 A abordagem poderia ser:
 
-> “Seu restaurante claramente já tem demanda. O problema não parece ser conseguir clientes. O problema é que cada vez que seu cliente volta pelo marketplace você paga novamente para acessar alguém que já conhece sua marca.”
+> “Seu restaurante claramente já tem demanda. O problema nêo parece ser conseguir clientes. O problema é que cada vez que seu cliente volta pelo marketplace você paga novamente para acessar alguém que já conhece sua marca.”
 
 Essa é uma abordagem muito mais forte do que vender “IA”.
 
@@ -199,7 +199,7 @@ Essa é uma abordagem muito mais forte do que vender “IA”.
 
 A tese pode ser aplicada a qualquer setor onde exista:
 
-**faturamento + intermediário + comissão + recorrência.**
+**faturamento + intermediário + comissêo + recorrência.**
 
 | Setor | Intermediário / dor | O que construir |
 |---|---|---|
@@ -207,12 +207,12 @@ A tese pode ser aplicada a qualquer setor onde exista:
 | Hotéis | OTAs | reserva direta |
 | Clínicas | marketplaces/agendamento | agenda + CRM |
 | Salões | plataformas de agendamento | clube + fidelidade |
-| Imobiliárias | portais | geração própria de leads |
+| Imobiliárias | portais | geraçêo própria de leads |
 | Academias | agregadores | comunidade + recorrência |
-| Oficinas | marketplaces/anúncios | CRM + manutenção recorrente |
+| Oficinas | marketplaces/anúncios | CRM + manutençêo recorrente |
 | Turismo | OTAs | reserva direta |
 | Cursos | marketplaces | comunidade própria |
-| Profissionais | plataformas | aquisição + CRM |
+| Profissionais | plataformas | aquisiçêo + CRM |
 
 A fórmula é:
 
@@ -230,7 +230,7 @@ Em vez de ensinar:
 
 ensine:
 
-> **“aprenda a localizar vazamentos de dinheiro e use IA para construir a correção.”**
+> **“aprenda a localizar vazamentos de dinheiro e use IA para construir a correçêo.”**
 
 Essa é uma mudança muito mais importante.
 
@@ -250,17 +250,17 @@ Transformar o problema em dinheiro.
 
 Mostrar a perda de forma simples e objetiva.
 
-## 4. Construir a solução rapidamente
+## 4. Construir a soluçêo rapidamente
 
-Usar IA, automação, agentes e ferramentas low-code/no-code para implementar.
+Usar IA, automaçêo, agentes e ferramentas low-code/no-code para implementar.
 
-## 5. Cobrar implantação
+## 5. Cobrar implantaçêo
 
 Receita inicial.
 
 ## 6. Cobrar recorrência
 
-Manutenção, campanhas, automações e melhoria contínua.
+Manutençêo, campanhas, automações e melhoria contínua.
 
 ## 7. Medir dinheiro recuperado
 
@@ -270,11 +270,11 @@ Provar ROI.
 
 # A ideia central
 
-Você não vende IA.
+Você nêo vende IA.
 
-Você não vende aplicativo.
+Você nêo vende aplicativo.
 
-Você não vende automação.
+Você nêo vende automaçêo.
 
 Você vende:
 
@@ -282,7 +282,7 @@ Você vende:
 
 Em resumo:
 
-> **Encontre empresas que estão perdendo dinheiro, mas ainda faturam o suficiente para pagar pela solução.  
+> **Encontre empresas que estêo perdendo dinheiro, mas ainda faturam o suficiente para pagar pela soluçêo.  
 > Mostre o vazamento.  
 > Corrija o vazamento.  
 > Meça o dinheiro recuperado.  

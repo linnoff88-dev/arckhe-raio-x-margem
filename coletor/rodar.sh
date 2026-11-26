@@ -4,7 +4,7 @@
 #   bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba --bairro "Água Verde" --limite 30 --ia claude
 #   bash coletor/rodar.sh --setor hotel --uf RS --cidade Gramado --limite 40
 #   bash coletor/rodar.sh --setor clinica --uf PR --cidade Curitiba --bairro Batel --buscar 25 --confirmar
-#   ... --simular   → só mostra os passos, não executa nada
+#   ... --simular   → só mostra os passos, nêo executa nada
 #
 # Setores: restaurante | hotel | clinica | salao
 # Fontes por setor: CNPJ (Receita) + OpenStreetMap; hotel + Cadastur; clínica + CNES.
@@ -95,9 +95,9 @@ if [ "$LIMITE" -gt 0 ]; then
     run python3 -u coletor/sitios.py "${ARGS[@]}"   # só mostra a estimativa de crédito
     ARGS=(--setor "$SIT" --entrada "$D/leads-$ID.json" --saida "$D/leads-$ID-enr.json" --limite "$LIMITE")
     [ "$IA" != nenhuma ] && ARGS+=(--ia "$IA")
-    echo "  (busca paga não confirmada: enriquecendo só quem já tem site)"
+    echo "  (busca paga nêo confirmada: enriquecendo só quem já tem site)"
   fi
   run python3 -u coletor/sitios.py "${ARGS[@]}"
   FINAL="$D/leads-$ID-enr.json"
 fi
-if [ "$SIMULAR" = 1 ]; then echo "(simulação: nada foi executado; a saída seria $FINAL)"; else echo "SAIDA: $FINAL"; fi
+if [ "$SIMULAR" = 1 ]; then echo "(simulaçêo: nada foi executado; a saída seria $FINAL)"; else echo "SAIDA: $FINAL"; fi

@@ -1,7 +1,7 @@
 /*
  * Pacote BASE: SERVIÇOS COM AGENDA (Brasil)
  *
- * Modelo padrão para negócios de hora marcada e cliente que volta: clínicas,
+ * Modelo padrêo para negócios de hora marcada e cliente que volta: clínicas,
  * salões, barbearias, estúdios, pet shops, oficinas... Perfis herdam daqui
  * (setores/clinica.js, setores/salao.js) com setores/_herdar.js e trocam só
  * termos, números de referência, CNAEs e o que for próprio do nicho.
@@ -32,21 +32,21 @@
       { id: 'clientes', titulo: '{Clientes} e vendas' },
       { id: 'plataforma', titulo: '{Plataforma} e intermediários' },
       { id: 'pagamentos', titulo: 'Pagamentos e caixa' },
-      { id: 'operacao', titulo: 'Operação e marketing' }
+      { id: 'operacao', titulo: 'Operaçêo e marketing' }
     ],
 
     entradas: [
       { id: 'faturamento', grupo: 'geral', rotulo: 'Faturamento total do mês', unidade: 'R$', exemplo: 60000 },
       { id: 'atendimentos_mes', grupo: 'geral', rotulo: '{Atendimentos} realizados por mês', unidade: 'un', exemplo: 400 },
       { id: 'ticket_medio', grupo: 'geral', rotulo: 'Valor médio de um {atendimento}', unidade: 'R$', exemplo: 150 },
-      { id: 'margem_contrib_pct', grupo: 'geral', rotulo: 'Margem de contribuição do {atendimento} (preço − material − comissão do {profissional} − taxa)', unidade: '%', exemplo: 50,
-        ajuda: 'Comissão de {profissional} por produção é custo variável e sai da margem; aluguel e salário fixo não.' },
+      { id: 'margem_contrib_pct', grupo: 'geral', rotulo: 'Margem de contribuiçêo do {atendimento} (preço − material − comissêo do {profissional} − taxa)', unidade: '%', exemplo: 50,
+        ajuda: 'Comissêo de {profissional} por produçêo é custo variável e sai da margem; aluguel e salário fixo nêo.' },
 
       { id: 'falta_pct', grupo: 'agenda', rotulo: 'Faltas sem aviso (% dos {atendimentos} agendados)', unidade: '%', exemplo: 15 },
-      { id: 'falta_meta_pct', grupo: 'agenda', rotulo: 'Meta de faltas com confirmação automática e sinal', unidade: '%', exemplo: 7 },
+      { id: 'falta_meta_pct', grupo: 'agenda', rotulo: 'Meta de faltas com confirmaçêo automática e sinal', unidade: '%', exemplo: 7 },
       { id: 'horas_disponiveis_mes', grupo: 'agenda', rotulo: 'Horas de agenda disponíveis no mês (todos os {profissionais})', unidade: 'h', exemplo: 600 },
-      { id: 'ocupacao_pct', grupo: 'agenda', rotulo: 'Ocupação da agenda (horas agendadas ÷ disponíveis)', unidade: '%', exemplo: 65 },
-      { id: 'ocupacao_meta_pct', grupo: 'agenda', rotulo: 'Meta de ocupação (lista de espera, horário de baixa, retorno programado)', unidade: '%', exemplo: 75 },
+      { id: 'ocupacao_pct', grupo: 'agenda', rotulo: 'Ocupaçêo da agenda (horas agendadas ÷ disponíveis)', unidade: '%', exemplo: 65 },
+      { id: 'ocupacao_meta_pct', grupo: 'agenda', rotulo: 'Meta de ocupaçêo (lista de espera, horário de baixa, retorno programado)', unidade: '%', exemplo: 75 },
       { id: 'receita_hora', grupo: 'agenda', rotulo: 'Receita média por hora atendida', unidade: 'R$', exemplo: 100 },
 
       { id: 'clientes_novos_mes', grupo: 'clientes', rotulo: '{Clientes} novos por mês', unidade: 'un', exemplo: 60 },
@@ -59,16 +59,16 @@
       { id: 'margem_adicional_pct', grupo: 'clientes', rotulo: 'Margem do adicional', unidade: '%', exemplo: 40 },
 
       { id: 'receita_plataforma', grupo: 'plataforma', rotulo: 'Receita vinda de {plataforma}/marketplace que cobra por {cliente} ou por agendamento', unidade: 'R$', exemplo: 0,
-        ajuda: 'Só o que paga comissão por agendamento ou por {cliente} novo. Mensalidade fixa de software não é vazamento por {cliente}.' },
+        ajuda: 'Só o que paga comissêo por agendamento ou por {cliente} novo. Mensalidade fixa de software nêo é vazamento por {cliente}.' },
       { id: 'comissao_plataforma_pct', grupo: 'plataforma', rotulo: 'Custo efetivo dessa {plataforma} (% da receita que veio dela)', unidade: '%', exemplo: 0 },
       { id: 'custo_proprio_pct', grupo: 'plataforma', rotulo: 'Custo do agendamento próprio (% da receita)', unidade: '%', exemplo: 2 },
       { id: 'recorrente_plataforma_pct', grupo: 'plataforma', rotulo: 'Parte dessa receita de {clientes} que já vieram antes', unidade: '%', exemplo: 30 },
 
-      { id: 'fat_cartao', grupo: 'pagamentos', rotulo: 'Recebido no cartão no mês', unidade: 'R$', exemplo: 35000 },
-      { id: 'mdr_atual_pct', grupo: 'pagamentos', rotulo: 'Taxa média atual do cartão', unidade: '%', exemplo: 3.0 },
+      { id: 'fat_cartao', grupo: 'pagamentos', rotulo: 'Recebido no cartêo no mês', unidade: 'R$', exemplo: 35000 },
+      { id: 'mdr_atual_pct', grupo: 'pagamentos', rotulo: 'Taxa média atual do cartêo', unidade: '%', exemplo: 3.0 },
       { id: 'mdr_referencia_pct', grupo: 'pagamentos', rotulo: 'Taxa negociável de referência', unidade: '%', exemplo: 2.2 },
       { id: 'valor_antecipado', grupo: 'pagamentos', rotulo: 'Valor antecipado no mês', unidade: 'R$', exemplo: 0 },
-      { id: 'custo_antecipacao_pct', grupo: 'pagamentos', rotulo: 'Custo da antecipação (% sobre o antecipado)', unidade: '%', exemplo: 0 },
+      { id: 'custo_antecipacao_pct', grupo: 'pagamentos', rotulo: 'Custo da antecipaçêo (% sobre o antecipado)', unidade: '%', exemplo: 0 },
       { id: 'juros_multas_mes', grupo: 'pagamentos', rotulo: 'Juros, multas e encargos por falta de caixa', unidade: 'R$', exemplo: 0 },
 
       { id: 'horas_agenda_manual_semana', grupo: 'operacao', rotulo: 'Horas/semana marcando, confirmando e remarcando por WhatsApp/telefone', unidade: 'h', exemplo: 12 },
@@ -83,7 +83,7 @@
         entradas: ['atendimentos_mes', 'falta_pct', 'falta_meta_pct', 'ticket_medio', 'margem_contrib_pct'],
         formula: 'atendimentos_mes * Math.max(0, falta_pct - falta_meta_pct)/100 * ticket_medio * margem_contrib_pct/100',
         recuperavel_pct: 60, dificuldade: 1, prazo_semanas: 2,
-        explicacao: 'Horário reservado e vazio: o {profissional} está lá, o {atendimento} não acontece. Confirmação automática, lista de espera e sinal por Pix nos horários disputados.',
+        explicacao: 'Horário reservado e vazio: o {profissional} está lá, o {atendimento} nêo acontece. Confirmaçêo automática, lista de espera e sinal por Pix nos horários disputados.',
         como_medir: { base: '% de faltas nas 4 semanas anteriores (da agenda)', metrica: '% de faltas no mês × {atendimentos} × valor médio', janela: 'mensal' },
         receitas: ['agenda-cheia', 'cobranca'],
         fonte: { texto: 'Taxa de falta sai da agenda do próprio negócio; referência do setor em docs/setores/servicos.md.', verificado: false }
@@ -93,13 +93,13 @@
         entradas: ['horas_disponiveis_mes', 'ocupacao_pct', 'ocupacao_meta_pct', 'receita_hora', 'margem_contrib_pct'],
         formula: 'horas_disponiveis_mes * Math.max(0, ocupacao_meta_pct - ocupacao_pct)/100 * receita_hora * margem_contrib_pct/100',
         recuperavel_pct: 40, dificuldade: 3, prazo_semanas: 8,
-        explicacao: 'Agenda com buraco fixo (manhã de terça, fim de tarde de segunda). Retorno programado, lista de espera e oferta para horário de baixa enchem sem baixar preço do horário nobre.',
-        como_medir: { base: 'Ocupação por dia e faixa de horário nas 4 semanas anteriores', metrica: 'Mesma ocupação depois', janela: 'mensal' },
+        explicacao: 'Agenda com buraco fixo (manhê de terça, fim de tarde de segunda). Retorno programado, lista de espera e oferta para horário de baixa enchem sem baixar preço do horário nobre.',
+        como_medir: { base: 'Ocupaçêo por dia e faixa de horário nas 4 semanas anteriores', metrica: 'Mesma ocupaçêo depois', janela: 'mensal' },
         receitas: ['agenda-cheia', 'marketing-local'],
-        fonte: { texto: 'Medida na agenda do próprio negócio. Falta sem aviso entra no vazamento anterior, não aqui.', verificado: false }
+        fonte: { texto: 'Medida na agenda do próprio negócio. Falta sem aviso entra no vazamento anterior, nêo aqui.', verificado: false }
       },
       {
-        id: 'retorno', nome: '{Cliente} que não volta no prazo',
+        id: 'retorno', nome: '{Cliente} que nêo volta no prazo',
         entradas: ['clientes_novos_mes', 'retorno_atual_pct', 'retorno_meta_pct', 'ticket_medio', 'atendimentos_mes_recorrente', 'margem_contrib_pct'],
         formula: 'clientes_novos_mes * Math.max(0, retorno_meta_pct - retorno_atual_pct)/100 * ticket_medio * atendimentos_mes_recorrente * margem_contrib_pct/100',
         recuperavel_pct: 50, dificuldade: 2, prazo_semanas: 8,
@@ -123,13 +123,13 @@
         entradas: ['atendimentos_mes', 'pct_com_adicional_atual', 'pct_com_adicional_meta', 'valor_adicional', 'margem_adicional_pct'],
         formula: 'atendimentos_mes * Math.max(0, pct_com_adicional_meta - pct_com_adicional_atual)/100 * valor_adicional * margem_adicional_pct/100',
         recuperavel_pct: 50, dificuldade: 2, prazo_semanas: 4,
-        explicacao: 'Serviço complementar ou produto oferecido na hora certa, sem pressão.',
+        explicacao: 'Serviço complementar ou produto oferecido na hora certa, sem pressêo.',
         como_medir: { base: '% de {atendimentos} com adicional nos 30 dias anteriores', metrica: '% atual × valor médio', janela: 'mensal' },
         receitas: ['agenda-cheia'],
         fonte: { texto: 'Sai do caixa/sistema do próprio negócio.', verificado: false }
       },
       {
-        id: 'pagamentos', nome: 'Taxas de cartão acima do mercado',
+        id: 'pagamentos', nome: 'Taxas de cartêo acima do mercado',
         entradas: ['fat_cartao', 'mdr_atual_pct', 'mdr_referencia_pct'],
         formula: 'fat_cartao * Math.max(0, mdr_atual_pct - mdr_referencia_pct)/100',
         recuperavel_pct: 70, dificuldade: 1, prazo_semanas: 2,
@@ -139,12 +139,12 @@
         fonte: { texto: 'MDR médio BC 2º sem/2025: crédito 2,10%, débito 1,08% (docs/ANALISE.md).', verificado: true }
       },
       {
-        id: 'antecipacao', nome: 'Antecipação de recebíveis',
+        id: 'antecipacao', nome: 'Antecipaçêo de recebíveis',
         entradas: ['valor_antecipado', 'custo_antecipacao_pct'],
         formula: 'valor_antecipado * custo_antecipacao_pct/100',
         recuperavel_pct: 50, dificuldade: 2, prazo_semanas: 4,
         explicacao: 'Antecipar por hábito custa juros.',
-        como_medir: { base: 'Custo de antecipação nos 3 meses anteriores', metrica: 'Custo no mês', janela: 'mensal' },
+        como_medir: { base: 'Custo de antecipaçêo nos 3 meses anteriores', metrica: 'Custo no mês', janela: 'mensal' },
         receitas: ['cobranca'],
         fonte: { texto: 'Extrato do próprio negócio.', verificado: true }
       },
@@ -153,17 +153,17 @@
         entradas: ['juros_multas_mes'],
         formula: 'juros_multas_mes',
         recuperavel_pct: 60, dificuldade: 2, prazo_semanas: 4,
-        explicacao: 'Conta atrasada e cheque especial são sintoma de caixa sem previsão.',
+        explicacao: 'Conta atrasada e cheque especial sêo sintoma de caixa sem previsêo.',
         como_medir: { base: 'Encargos nos 3 meses anteriores', metrica: 'Encargos no mês', janela: 'mensal' },
         receitas: ['cobranca'],
         fonte: { texto: 'Extrato bancário.', verificado: true }
       },
       {
-        id: 'mao_de_obra', nome: 'Recepção presa marcando e confirmando à mão',
+        id: 'mao_de_obra', nome: 'Recepçêo presa marcando e confirmando à mêo',
         entradas: ['horas_agenda_manual_semana', 'custo_hora'],
         formula: 'horas_agenda_manual_semana * 4.33 * custo_hora',
         recuperavel_pct: 60, dificuldade: 2, prazo_semanas: 3,
-        explicacao: 'Agendamento online e confirmação automática liberam horas — ganho real só se as horas forem realocadas.',
+        explicacao: 'Agendamento online e confirmaçêo automática liberam horas — ganho real só se as horas forem realocadas.',
         como_medir: { base: 'Horas medidas em 1 semana típica antes', metrica: 'Horas em 1 semana típica depois', janela: 'mensal' },
         receitas: ['agenda-cheia'],
         fonte: { texto: 'Medir com o próprio negócio.', verificado: false }
@@ -173,17 +173,17 @@
         entradas: ['gasto_anuncios_mes', 'anuncio_para_clientes_pct'],
         formula: 'gasto_anuncios_mes * anuncio_para_clientes_pct/100',
         recuperavel_pct: 50, dificuldade: 2, prazo_semanas: 4,
-        explicacao: 'Sem base própria não dá para excluir {clientes} atuais do anúncio nem falar com eles de graça.',
-        como_medir: { base: 'Custo por {cliente} novo atribuído a anúncio antes', metrica: 'Mesmo custo com lista de exclusão', janela: 'mensal' },
+        explicacao: 'Sem base própria nêo dá para excluir {clientes} atuais do anúncio nem falar com eles de graça.',
+        como_medir: { base: 'Custo por {cliente} novo atribuído a anúncio antes', metrica: 'Mesmo custo com lista de exclusêo', janela: 'mensal' },
         receitas: ['marketing-local', 'aquisicao'],
         fonte: { texto: 'Estimativa a validar com público personalizado.', verificado: false }
       }
     ],
 
     receitas: {
-      'agenda-cheia': { nome: 'Agenda cheia', doc: 'docs/modulos/servicos-agenda.md', resumo: 'Confirmação automática, lista de espera, sinal por Pix, retorno programado, plano/assinatura com Pix Automático.' },
-      'aquisicao': { nome: 'Ganho e retenção de {clientes}', doc: 'docs/modulos/aquisicao.md', resumo: 'Base própria consentida, régua de retorno, indicação.' },
-      'cobranca': { nome: 'Cobrança e pagamentos', doc: 'docs/modulos/cobranca.md', resumo: 'Taxas, Pix, sinal de agendamento, antecipação só quando precisa.' },
+      'agenda-cheia': { nome: 'Agenda cheia', doc: 'docs/modulos/servicos-agenda.md', resumo: 'Confirmaçêo automática, lista de espera, sinal por Pix, retorno programado, plano/assinatura com Pix Automático.' },
+      'aquisicao': { nome: 'Ganho e retençêo de {clientes}', doc: 'docs/modulos/aquisicao.md', resumo: 'Base própria consentida, régua de retorno, indicaçêo.' },
+      'cobranca': { nome: 'Cobrança e pagamentos', doc: 'docs/modulos/cobranca.md', resumo: 'Taxas, Pix, sinal de agendamento, antecipaçêo só quando precisa.' },
       'marketing-local': { nome: 'Marketing local e comunidade', doc: 'docs/modulos/marketing-local.md', resumo: 'Parcerias com negócios vizinhos, presença no Google, comunidade do bairro.' }
     },
 
@@ -201,7 +201,7 @@
       criterios: [
         { id: 'nota', sinal: 'nota', teste: 'v >= 4.5', rotulo: 'Nota no Google ≥ 4,5', peso: 15 },
         { id: 'avaliacoes', sinal: 'avaliacoes', teste: 'v >= 100', rotulo: '100+ avaliações (tem demanda)', peso: 20 },
-        { id: 'whatsapp_manual', sinal: 'whatsapp_manual', teste: 'v === true', rotulo: 'Agenda à mão (falta e horário vazio)', peso: 20 },
+        { id: 'whatsapp_manual', sinal: 'whatsapp_manual', teste: 'v === true', rotulo: 'Agenda à mêo (falta e horário vazio)', peso: 20 },
         { id: 'sem_agenda_online', sinal: 'pedido_proprio', teste: 'v === false', rotulo: 'Sem agendamento online', peso: 10 },
         { id: 'marketplace', sinal: 'marketplace', teste: 'v === true', rotulo: 'Paga {plataforma} por {cliente}', peso: 5 },
         { id: 'instagram', sinal: 'instagram_ativo', teste: 'v === true', rotulo: 'Instagram ativo', peso: 10 },
@@ -210,8 +210,8 @@
       alertas: [
         { id: 'pouca_demanda', teste: 'l.sinais.avaliacoes != null && l.sinais.avaliacoes < 20', texto: 'Poucas avaliações: talvez falte demanda.' },
         { id: 'nota_baixa', teste: 'l.sinais.nota != null && l.sinais.nota < 4.0', texto: 'Nota abaixo de 4,0: problema pode ser o serviço.' },
-        { id: 'mei', teste: 'l.porte === "MEI"', texto: 'MEI: estrutura de uma pessoa; implantação precisa ser mínima.' },
-        { id: 'inativa', teste: 'l.situacao && l.situacao !== "ATIVA"', texto: 'CNPJ não está ativo na Receita.' }
+        { id: 'mei', teste: 'l.porte === "MEI"', texto: 'MEI: estrutura de uma pessoa; implantaçêo precisa ser mínima.' },
+        { id: 'inativa', teste: 'l.situacao && l.situacao !== "ATIVA"', texto: 'CNPJ nêo está ativo na Receita.' }
       ],
       potencial: {
         faturamento_por_porte: { MEI: [0, 6750], ME: [6750, 30000], EPP: [30000, 400000], DEMAIS: [400000, 1000000] },
@@ -226,12 +226,12 @@
         demanda: 'Vi que {nome} tem nota {nota} com {avaliacoes} avaliações no Google — {clientes} vocês têm.',
         conheco_local: 'Conheço {nome}, em {local}.',
         conheco: 'Conheço {nome}.',
-        sem_canal: 'Não encontrei como agendar direto sem mandar mensagem — cada marcação, confirmação e remarcação passa por alguém da equipe.',
-        com_canal: 'Vi que vocês já têm agendamento online — o ponto é quanto da agenda ainda fica vazia por falta e por {cliente} que não volta no prazo.',
-        sem_fidelidade: 'Também não vi plano ou clube: o {cliente} que gosta não tem motivo para garantir o próximo horário.',
-        convite: 'Faço um diagnóstico de 40 minutos que mostra, em reais por mês, quanto escapa em falta sem aviso, horário vazio, {cliente} que não volta e taxa de cartão. Sem custo: se não aparecer pelo menos R$ 1,5 mil por mês, eu mesmo digo que não vale mexer. Qual dia é mais tranquilo?'
+        sem_canal: 'Nêo encontrei como agendar direto sem mandar mensagem — cada marcaçêo, confirmaçêo e remarcaçêo passa por alguém da equipe.',
+        com_canal: 'Vi que vocês já têm agendamento online — o ponto é quanto da agenda ainda fica vazia por falta e por {cliente} que nêo volta no prazo.',
+        sem_fidelidade: 'Também nêo vi plano ou clube: o {cliente} que gosta nêo tem motivo para garantir o próximo horário.',
+        convite: 'Faço um diagnóstico de 40 minutos que mostra, em reais por mês, quanto escapa em falta sem aviso, horário vazio, {cliente} que nêo volta e taxa de cartêo. Sem custo: se nêo aparecer pelo menos R$ 1,5 mil por mês, eu mesmo digo que nêo vale mexer. Qual dia é mais tranquilo?'
       },
-      abordagem: 'Pelo que vi, a agenda depende de alguém marcando e confirmando à mão — é aí que nascem a falta sem aviso e o horário vazio.'
+      abordagem: 'Pelo que vi, a agenda depende de alguém marcando e confirmando à mêo — é aí que nascem a falta sem aviso e o horário vazio.'
     }
   };
 

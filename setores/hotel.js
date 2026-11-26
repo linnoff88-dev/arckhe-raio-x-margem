@@ -2,13 +2,13 @@
  * Pacote de setor: HOTÉIS E POUSADAS (Brasil)
  *
  * Mesmo formato do pacote restaurante (ver docs/ARQUITETURA.md). Referências e
- * contratos das OTAs em docs/setores/hotel.md; o que pode e o que não pode em
- * docs/TERMOS.md (seção hotel).
+ * contratos das OTAs em docs/setores/hotel.md; o que pode e o que nêo pode em
+ * docs/TERMOS.md (seçêo hotel).
  *
  * Regra de ouro do setor (Booking, cl. 2.2 — Brasil é país de "paridade
- * restrita"): o site próprio NÃO pode publicar tarifa menor que a da Booking.
+ * restrita"): o site próprio NêO pode publicar tarifa menor que a da Booking.
  * O canal direto ganha por benefício e por tarifa fechada (e-mail, WhatsApp,
- * balcão), nunca por preço público menor.
+ * balcêo), nunca por preço público menor.
  */
 (function (g) {
   var pacote = {
@@ -22,10 +22,10 @@
     grupos: [
       { id: 'geral', titulo: 'Números gerais da hospedagem' },
       { id: 'canais', titulo: 'Sites de reserva (OTAs) e reserva direta' },
-      { id: 'temporada', titulo: 'Ocupação e baixa temporada' },
+      { id: 'temporada', titulo: 'Ocupaçêo e baixa temporada' },
       { id: 'hospedes', titulo: 'Hóspedes e receita extra' },
       { id: 'pagamentos', titulo: 'Pagamentos, cancelamentos e caixa' },
-      { id: 'operacao', titulo: 'Operação e marketing' }
+      { id: 'operacao', titulo: 'Operaçêo e marketing' }
     ],
 
     entradas: [
@@ -33,21 +33,21 @@
       { id: 'uhs', grupo: 'geral', rotulo: 'Unidades habitacionais (quartos/chalés)', unidade: 'un', exemplo: 30 },
       { id: 'reservas_mes', grupo: 'geral', rotulo: 'Reservas por mês', unidade: 'un', exemplo: 220 },
       { id: 'valor_reserva', grupo: 'geral', rotulo: 'Valor médio de uma reserva (estadia inteira)', unidade: 'R$', exemplo: 1000 },
-      { id: 'margem_contrib_pct', grupo: 'geral', rotulo: 'Margem de contribuição da diária (diária − custos variáveis: lavanderia, café, amenities, comissão média)', unidade: '%', exemplo: 65,
-        ajuda: 'Custos fixos (folha, aluguel) não entram: quarto vazio não economiza folha.' },
+      { id: 'margem_contrib_pct', grupo: 'geral', rotulo: 'Margem de contribuiçêo da diária (diária − custos variáveis: lavanderia, café, amenities, comissêo média)', unidade: '%', exemplo: 65,
+        ajuda: 'Custos fixos (folha, aluguel) nêo entram: quarto vazio nêo economiza folha.' },
 
       { id: 'receita_ota', grupo: 'canais', rotulo: 'Receita vinda de OTAs (Booking, Expedia, Decolar, Airbnb, Hurb)', unidade: 'R$', exemplo: 132000 },
-      { id: 'comissao_ota_pct', grupo: 'canais', rotulo: 'Custo efetivo das OTAs (comissão + programa Preferencial/Genius + taxa de pagamento)', unidade: '%', exemplo: 18,
-        ajuda: 'Booking 15% padrão, 18% no Preferencial (07/2026); Airbnb 16% na taxa única no Brasil. Use as faturas do mês.' },
+      { id: 'comissao_ota_pct', grupo: 'canais', rotulo: 'Custo efetivo das OTAs (comissêo + programa Preferencial/Genius + taxa de pagamento)', unidade: '%', exemplo: 18,
+        ajuda: 'Booking 15% padrêo, 18% no Preferencial (07/2026); Airbnb 16% na taxa única no Brasil. Use as faturas do mês.' },
       { id: 'custo_direto_pct', grupo: 'canais', rotulo: 'Custo da reserva direta (motor de reserva + pagamento + anúncio de marca)', unidade: '%', exemplo: 6 },
       { id: 'recorrente_ota_pct', grupo: 'canais', rotulo: 'Parte da receita OTA de hóspedes que já se hospedaram ou que poderiam reservar direto', unidade: '%', exemplo: 15,
         ajuda: 'Cruze nome do hóspede OTA com o histórico do PMS. Sem histórico: 10–20% é premissa a validar.' },
       { id: 'adicional_programa_pct', grupo: 'canais', rotulo: 'Pontos extras pagos por programa de visibilidade (ex.: Preferencial = +3 p.p.)', unidade: 'p.p.', exemplo: 3 },
-      { id: 'programa_sem_retorno_pct', grupo: 'canais', rotulo: 'Parte desse extra que NÃO volta como reserva a mais', unidade: '%', exemplo: 50,
+      { id: 'programa_sem_retorno_pct', grupo: 'canais', rotulo: 'Parte desse extra que NêO volta como reserva a mais', unidade: '%', exemplo: 50,
         ajuda: 'Teste: compare reservas por OTA 2 meses com e sem o programa. Sem teste, 50% é premissa.' },
 
-      { id: 'ocupacao_baixa_pct', grupo: 'temporada', rotulo: 'Ocupação média nos meses de baixa temporada', unidade: '%', exemplo: 40 },
-      { id: 'ocupacao_meta_baixa_pct', grupo: 'temporada', rotulo: 'Meta realista de ocupação na baixa (pacotes, eventos, mercado regional, corporativo)', unidade: '%', exemplo: 48 },
+      { id: 'ocupacao_baixa_pct', grupo: 'temporada', rotulo: 'Ocupaçêo média nos meses de baixa temporada', unidade: '%', exemplo: 40 },
+      { id: 'ocupacao_meta_baixa_pct', grupo: 'temporada', rotulo: 'Meta realista de ocupaçêo na baixa (pacotes, eventos, mercado regional, corporativo)', unidade: '%', exemplo: 48 },
       { id: 'diaria_baixa', grupo: 'temporada', rotulo: 'Diária média na baixa temporada', unidade: 'R$', exemplo: 350 },
 
       { id: 'retorno_atual_pct', grupo: 'hospedes', rotulo: 'Hóspedes que voltam em até 12 meses (hoje)', unidade: '%', exemplo: 4 },
@@ -57,16 +57,16 @@
       { id: 'valor_extra', grupo: 'hospedes', rotulo: 'Valor médio do extra', unidade: 'R$', exemplo: 180 },
       { id: 'margem_extra_pct', grupo: 'hospedes', rotulo: 'Margem do extra', unidade: '%', exemplo: 50 },
 
-      { id: 'fat_cartao', grupo: 'pagamentos', rotulo: 'Recebido no cartão (fora das OTAs) no mês', unidade: 'R$', exemplo: 70000 },
-      { id: 'mdr_atual_pct', grupo: 'pagamentos', rotulo: 'Taxa média atual do cartão', unidade: '%', exemplo: 3.2 },
+      { id: 'fat_cartao', grupo: 'pagamentos', rotulo: 'Recebido no cartêo (fora das OTAs) no mês', unidade: 'R$', exemplo: 70000 },
+      { id: 'mdr_atual_pct', grupo: 'pagamentos', rotulo: 'Taxa média atual do cartêo', unidade: '%', exemplo: 3.2 },
       { id: 'mdr_referencia_pct', grupo: 'pagamentos', rotulo: 'Taxa negociável de referência', unidade: '%', exemplo: 2.3 },
       { id: 'valor_antecipado', grupo: 'pagamentos', rotulo: 'Valor antecipado no mês', unidade: 'R$', exemplo: 0 },
-      { id: 'custo_antecipacao_pct', grupo: 'pagamentos', rotulo: 'Custo da antecipação (% sobre o antecipado)', unidade: '%', exemplo: 0 },
+      { id: 'custo_antecipacao_pct', grupo: 'pagamentos', rotulo: 'Custo da antecipaçêo (% sobre o antecipado)', unidade: '%', exemplo: 0 },
       { id: 'cancelamentos_mes', grupo: 'pagamentos', rotulo: 'Reservas canceladas tarde ou no-show por mês', unidade: 'un', exemplo: 6 },
-      { id: 'nao_cobrado_pct', grupo: 'pagamentos', rotulo: 'Parte desses que não foi cobrada (sem garantia/pré-pagamento)', unidade: '%', exemplo: 70 },
+      { id: 'nao_cobrado_pct', grupo: 'pagamentos', rotulo: 'Parte desses que nêo foi cobrada (sem garantia/pré-pagamento)', unidade: '%', exemplo: 70 },
       { id: 'juros_multas_mes', grupo: 'pagamentos', rotulo: 'Juros, multas e encargos por falta de caixa (baixa temporada)', unidade: 'R$', exemplo: 0 },
 
-      { id: 'horas_reserva_manual_semana', grupo: 'operacao', rotulo: 'Horas/semana respondendo cotação e reserva por WhatsApp/e-mail', unidade: 'h', exemplo: 25 },
+      { id: 'horas_reserva_manual_semana', grupo: 'operacao', rotulo: 'Horas/semana respondendo cotaçêo e reserva por WhatsApp/e-mail', unidade: 'h', exemplo: 25 },
       { id: 'custo_hora', grupo: 'operacao', rotulo: 'Custo da hora de trabalho com encargos', unidade: 'R$', exemplo: 18 },
       { id: 'gasto_anuncios_mes', grupo: 'operacao', rotulo: 'Gasto com anúncios e metabuscadores (Google Hotel Ads, Meta)', unidade: 'R$', exemplo: 2500 },
       { id: 'anuncio_para_clientes_pct', grupo: 'operacao', rotulo: 'Parte que alcança quem já se hospedou', unidade: '%', exemplo: 30 }
@@ -74,37 +74,37 @@
 
     vazamentos: [
       {
-        id: 'ota_recorrente', nome: 'OTA cobrando comissão de hóspede que já é seu',
+        id: 'ota_recorrente', nome: 'OTA cobrando comissêo de hóspede que já é seu',
         entradas: ['receita_ota', 'recorrente_ota_pct', 'comissao_ota_pct', 'custo_direto_pct'],
         formula: 'receita_ota * recorrente_ota_pct/100 * Math.max(0, comissao_ota_pct - custo_direto_pct)/100',
         recuperavel_pct: 40, dificuldade: 3, prazo_semanas: 8,
-        explicacao: 'Hóspede que volta, ou que achou o hotel no Google e reservou pela OTA, paga comissão de novo. A diferença para o custo da reserva direta é o vazamento.',
-        como_medir: { base: 'Receita e comissão por canal nos 3 meses equivalentes do ano anterior (sazonalidade!)', metrica: 'Reservas diretas de hóspedes identificados × diferença de custo', janela: 'mensal, comparando com o mesmo mês do ano anterior' },
+        explicacao: 'Hóspede que volta, ou que achou o hotel no Google e reservou pela OTA, paga comissêo de novo. A diferença para o custo da reserva direta é o vazamento.',
+        como_medir: { base: 'Receita e comissêo por canal nos 3 meses equivalentes do ano anterior (sazonalidade!)', metrica: 'Reservas diretas de hóspedes identificados × diferença de custo', janela: 'mensal, comparando com o mesmo mês do ano anterior' },
         receitas: ['reserva-direta', 'aquisicao'],
         fonte: { texto: 'Booking 15%/18% (Panrotas 07/2026); Airbnb 16% (Airbnb, artigo 1857); 55% das reservas por canais indiretos (FOHB/Noctua 2024). Ver docs/setores/hotel.md.', verificado: true }
       },
       {
-        id: 'programa_ota', nome: 'Programa de visibilidade da OTA que não se paga',
+        id: 'programa_ota', nome: 'Programa de visibilidade da OTA que nêo se paga',
         entradas: ['receita_ota', 'adicional_programa_pct', 'programa_sem_retorno_pct'],
         formula: 'receita_ota * adicional_programa_pct/100 * programa_sem_retorno_pct/100',
         recuperavel_pct: 60, dificuldade: 1, prazo_semanas: 8,
-        explicacao: 'Preferencial/Genius cobram pontos a mais pela visibilidade. Se as reservas extras não pagam o adicional, é dinheiro saindo. Resolve-se com teste: 2 meses com e sem.',
-        como_medir: { base: 'Reservas e comissão por OTA com o programa ativo', metrica: 'Mesmas métricas no período de teste sem o programa', janela: 'bimestral, ajustado pela sazonalidade' },
+        explicacao: 'Preferencial/Genius cobram pontos a mais pela visibilidade. Se as reservas extras nêo pagam o adicional, é dinheiro saindo. Resolve-se com teste: 2 meses com e sem.',
+        como_medir: { base: 'Reservas e comissêo por OTA com o programa ativo', metrica: 'Mesmas métricas no período de teste sem o programa', janela: 'bimestral, ajustado pela sazonalidade' },
         receitas: ['reserva-direta'],
-        fonte: { texto: 'Preferencial 18% × padrão 15% na Booking (07/2026). Retorno do programa é premissa a testar.', verificado: false }
+        fonte: { texto: 'Preferencial 18% × padrêo 15% na Booking (07/2026). Retorno do programa é premissa a testar.', verificado: false }
       },
       {
         id: 'baixa_temporada', nome: 'Quarto vazio na baixa temporada',
         entradas: ['uhs', 'ocupacao_baixa_pct', 'ocupacao_meta_baixa_pct', 'diaria_baixa', 'margem_contrib_pct'],
         formula: 'uhs * 30 * Math.max(0, ocupacao_meta_baixa_pct - ocupacao_baixa_pct)/100 * diaria_baixa * margem_contrib_pct/100',
         recuperavel_pct: 50, dificuldade: 3, prazo_semanas: 10,
-        explicacao: 'Margem perdida por mês de baixa: quartos que poderiam ser vendidos com pacote, evento, mercado regional ou corporativo. Em Gramado a ocupação anual caiu a 45% em 2024 contra 85–100% nos picos.',
-        como_medir: { base: 'Ocupação e diária dos meses de baixa do ano anterior', metrica: 'Ocupação e diária dos mesmos meses, com pacotes/ações registrados', janela: 'mensal na baixa' },
+        explicacao: 'Margem perdida por mês de baixa: quartos que poderiam ser vendidos com pacote, evento, mercado regional ou corporativo. Em Gramado a ocupaçêo anual caiu a 45% em 2024 contra 85–100% nos picos.',
+        como_medir: { base: 'Ocupaçêo e diária dos meses de baixa do ano anterior', metrica: 'Ocupaçêo e diária dos mesmos meses, com pacotes/ações registrados', janela: 'mensal na baixa' },
         receitas: ['baixa-temporada', 'marketing-local'],
         fonte: { texto: 'Gramado: 45,30% em 2024, média ~56,7% (Jornal do Comércio 06/2025, dados municipais). Meta é premissa do implantador.', verificado: false }
       },
       {
-        id: 'retorno', nome: 'Hóspede que não volta',
+        id: 'retorno', nome: 'Hóspede que nêo volta',
         entradas: ['reservas_mes', 'retorno_atual_pct', 'retorno_meta_pct', 'valor_reserva', 'margem_contrib_pct'],
         formula: 'reservas_mes * Math.max(0, retorno_meta_pct - retorno_atual_pct)/100 * valor_reserva * margem_contrib_pct/100',
         recuperavel_pct: 50, dificuldade: 3, prazo_semanas: 16,
@@ -118,7 +118,7 @@
         entradas: ['reservas_mes', 'pct_com_extra_atual', 'pct_com_extra_meta', 'valor_extra', 'margem_extra_pct'],
         formula: 'reservas_mes * Math.max(0, pct_com_extra_meta - pct_com_extra_atual)/100 * valor_extra * margem_extra_pct/100',
         recuperavel_pct: 60, dificuldade: 2, prazo_semanas: 4,
-        explicacao: 'Jantar, fondue, late checkout, transfer, ingresso de atração, upgrade: ofertados no pré-check-in por mensagem, vendem sem desconto.',
+        explicacao: 'Jantar, fondue, late checkout, transfer, ingresso de atraçêo, upgrade: ofertados no pré-check-in por mensagem, vendem sem desconto.',
         como_medir: { base: '% de reservas com extra nos 60 dias anteriores', metrica: '% atual × valor médio do extra', janela: 'mensal' },
         receitas: ['reserva-direta'],
         fonte: { texto: 'Taxa de extras sai do PMS/caixa do próprio hotel.', verificado: false }
@@ -128,13 +128,13 @@
         entradas: ['cancelamentos_mes', 'nao_cobrado_pct', 'valor_reserva', 'margem_contrib_pct'],
         formula: 'cancelamentos_mes * nao_cobrado_pct/100 * valor_reserva * margem_contrib_pct/100',
         recuperavel_pct: 60, dificuldade: 2, prazo_semanas: 3,
-        explicacao: 'Reserva direta sem garantia (cartão/Pix de sinal) vira quarto bloqueado e vazio. Política clara + pré-pagamento por Pix.',
-        como_medir: { base: 'No-shows e cancelamentos tardios não cobrados nos 3 meses equivalentes', metrica: 'Mesmo número com política de garantia', janela: 'mensal' },
+        explicacao: 'Reserva direta sem garantia (cartêo/Pix de sinal) vira quarto bloqueado e vazio. Política clara + pré-pagamento por Pix.',
+        como_medir: { base: 'No-shows e cancelamentos tardios nêo cobrados nos 3 meses equivalentes', metrica: 'Mesmo número com política de garantia', janela: 'mensal' },
         receitas: ['cobranca', 'reserva-direta'],
-        fonte: { texto: 'Valores do próprio hotel; não há referência brasileira confiável.', verificado: false }
+        fonte: { texto: 'Valores do próprio hotel; nêo há referência brasileira confiável.', verificado: false }
       },
       {
-        id: 'pagamentos', nome: 'Taxas de cartão acima do mercado',
+        id: 'pagamentos', nome: 'Taxas de cartêo acima do mercado',
         entradas: ['fat_cartao', 'mdr_atual_pct', 'mdr_referencia_pct'],
         formula: 'fat_cartao * Math.max(0, mdr_atual_pct - mdr_referencia_pct)/100',
         recuperavel_pct: 70, dificuldade: 1, prazo_semanas: 2,
@@ -144,12 +144,12 @@
         fonte: { texto: 'MDR médio BC 2º sem/2025: crédito 2,10%, débito 1,08% (ver docs/ANALISE.md).', verificado: true }
       },
       {
-        id: 'antecipacao', nome: 'Antecipação de recebíveis',
+        id: 'antecipacao', nome: 'Antecipaçêo de recebíveis',
         entradas: ['valor_antecipado', 'custo_antecipacao_pct'],
         formula: 'valor_antecipado * custo_antecipacao_pct/100',
         recuperavel_pct: 50, dificuldade: 2, prazo_semanas: 4,
-        explicacao: 'Na baixa temporada o hotel antecipa para pagar a folha: crédito caro. Previsão de caixa e sinal por Pix nas reservas da alta reduzem a necessidade.',
-        como_medir: { base: 'Custo de antecipação nos 3 meses equivalentes', metrica: 'Custo no mês atual', janela: 'mensal' },
+        explicacao: 'Na baixa temporada o hotel antecipa para pagar a folha: crédito caro. Previsêo de caixa e sinal por Pix nas reservas da alta reduzem a necessidade.',
+        como_medir: { base: 'Custo de antecipaçêo nos 3 meses equivalentes', metrica: 'Custo no mês atual', janela: 'mensal' },
         receitas: ['cobranca'],
         fonte: { texto: 'Extrato do próprio hotel.', verificado: true }
       },
@@ -158,17 +158,17 @@
         entradas: ['juros_multas_mes'],
         formula: 'juros_multas_mes',
         recuperavel_pct: 60, dificuldade: 2, prazo_semanas: 4,
-        explicacao: 'Sazonalidade forte sem previsão de caixa vira cheque especial na baixa.',
+        explicacao: 'Sazonalidade forte sem previsêo de caixa vira cheque especial na baixa.',
         como_medir: { base: 'Encargos nos 3 meses equivalentes', metrica: 'Encargos no mês', janela: 'mensal' },
         receitas: ['cobranca'],
         fonte: { texto: 'Extrato bancário do hotel.', verificado: true }
       },
       {
-        id: 'mao_de_obra', nome: 'Recepção presa em cotação manual',
+        id: 'mao_de_obra', nome: 'Recepçêo presa em cotaçêo manual',
         entradas: ['horas_reserva_manual_semana', 'custo_hora'],
         formula: 'horas_reserva_manual_semana * 4.33 * custo_hora',
         recuperavel_pct: 50, dificuldade: 3, prazo_semanas: 6,
-        explicacao: 'Responder "tem vaga dia tal? quanto fica?" à mão. Motor de reserva e atendimento automático liberam horas — ganho real só se as horas forem realocadas.',
+        explicacao: 'Responder "tem vaga dia tal? quanto fica?" à mêo. Motor de reserva e atendimento automático liberam horas — ganho real só se as horas forem realocadas.',
         como_medir: { base: 'Horas medidas em 1 semana típica antes', metrica: 'Horas em 1 semana típica depois', janela: 'mensal' },
         receitas: ['reserva-direta'],
         fonte: { texto: 'Medir com o próprio hotel.', verificado: false }
@@ -179,7 +179,7 @@
         formula: 'gasto_anuncios_mes * anuncio_para_clientes_pct/100',
         recuperavel_pct: 50, dificuldade: 2, prazo_semanas: 4,
         explicacao: 'Sem base própria, o anúncio paga de novo por quem já conhece o hotel. Com base consentida, dá para excluir e falar de graça.',
-        como_medir: { base: 'Custo por reserva atribuída a anúncio antes', metrica: 'Mesmo custo com lista de exclusão', janela: 'mensal' },
+        como_medir: { base: 'Custo por reserva atribuída a anúncio antes', metrica: 'Mesmo custo com lista de exclusêo', janela: 'mensal' },
         receitas: ['marketing-local', 'aquisicao'],
         fonte: { texto: 'Estimativa a validar com público personalizado.', verificado: false }
       }
@@ -188,8 +188,8 @@
     receitas: {
       'reserva-direta': { nome: 'Reserva direta sem quebrar paridade', doc: 'docs/modulos/hotel-reserva-direta.md', resumo: 'Motor de reserva, tarifa fechada e benefício para quem reserva direto, base própria consentida, pré-check-in com extras.' },
       'baixa-temporada': { nome: 'Baixa temporada', doc: 'docs/modulos/hotel-baixa-temporada.md', resumo: 'Pacotes, mercado regional, corporativo e eventos; mínimo de noites nos picos; preço por demanda.' },
-      'aquisicao': { nome: 'Ganho e retenção de clientes', doc: 'docs/modulos/aquisicao.md', resumo: 'OTA traz, canal próprio retém: base consentida, régua, indicação.' },
-      'cobranca': { nome: 'Cobrança e pagamentos', doc: 'docs/modulos/cobranca.md', resumo: 'Taxas, garantia de reserva por Pix, antecipação só quando precisa, caixa da baixa temporada.' },
+      'aquisicao': { nome: 'Ganho e retençêo de clientes', doc: 'docs/modulos/aquisicao.md', resumo: 'OTA traz, canal próprio retém: base consentida, régua, indicaçêo.' },
+      'cobranca': { nome: 'Cobrança e pagamentos', doc: 'docs/modulos/cobranca.md', resumo: 'Taxas, garantia de reserva por Pix, antecipaçêo só quando precisa, caixa da baixa temporada.' },
       'marketing-local': { nome: 'Marketing local e comunidade', doc: 'docs/modulos/marketing-local.md', resumo: 'Parcerias com restaurantes, atrações e eventos da cidade.' }
     },
 
@@ -211,25 +211,25 @@
         { id: 'instagram', sinal: 'instagram_ativo', teste: 'v === true', rotulo: 'Instagram ativo', peso: 10 },
         // piloto Gramado/Canela: 60 de 69 já têm motor → critério separa pouco (peso 5)
         { id: 'sem_motor', sinal: 'pedido_proprio', teste: 'v === false', rotulo: 'Sem motor de reserva direta', peso: 5 },
-        { id: 'whatsapp_manual', sinal: 'whatsapp_manual', teste: 'v === true', rotulo: 'Reserva direta à mão', peso: 10 },
+        { id: 'whatsapp_manual', sinal: 'whatsapp_manual', teste: 'v === true', rotulo: 'Reserva direta à mêo', peso: 10 },
         // piloto: só 9 de 69 têm programa de hóspede → é o que mais separa (peso 20)
         { id: 'sem_fidelidade', sinal: 'fidelidade', teste: 'v === false', rotulo: 'Sem programa de hóspede', peso: 20 }
       ],
       alertas: [
-        { id: 'pequeno', teste: 'l.uhs != null && l.uhs < 8', texto: 'Menos de 8 UHs: receita pequena para pagar implantação.' },
-        { id: 'rede', teste: 'l.uhs != null && l.uhs > 200', texto: 'Mais de 200 UHs: provavelmente rede com central própria — decisão fora do hotel.' },
+        { id: 'pequeno', teste: 'l.uhs != null && l.uhs < 8', texto: 'Menos de 8 UHs: receita pequena para pagar implantaçêo.' },
+        { id: 'rede', teste: 'l.uhs != null && l.uhs > 200', texto: 'Mais de 200 UHs: provavelmente rede com central própria — decisêo fora do hotel.' },
         { id: 'pouca_demanda', teste: 'l.sinais.avaliacoes != null && l.sinais.avaliacoes < 50', texto: 'Poucas avaliações: talvez falte demanda.' },
         { id: 'nota_baixa', teste: 'l.sinais.nota != null && l.sinais.nota < 4.0', texto: 'Nota abaixo de 4,0: problema pode ser produto/serviço.' },
         { id: 'motel', teste: 'l.cnae === "5510803"', texto: 'Motel: dinâmica de canal diferente (fora da tese de OTA).' },
         { id: 'mei', teste: 'l.porte === "MEI"', texto: 'MEI: estrutura pequena.' },
-        { id: 'inativa', teste: 'l.situacao && l.situacao !== "ATIVA"', texto: 'CNPJ não está ativo na Receita.' }
+        { id: 'inativa', teste: 'l.situacao && l.situacao !== "ATIVA"', texto: 'CNPJ nêo está ativo na Receita.' }
       ],
-      // Receita estimada por UHs × 30 noites × ocupação 45–57% (Gramado 2024 e média)
+      // Receita estimada por UHs × 30 noites × ocupaçêo 45–57% (Gramado 2024 e média)
       // × diária R$ 250–600 (premissa de faixa, sem dado oficial) × fator do vazamento
-      // de OTA: 55% por OTA (FOHB) × 16% de comissão × 15% migrável (premissa).
+      // de OTA: 55% por OTA (FOHB) × 16% de comissêo × 15% migrável (premissa).
       potencial: {
         formula: 'l.uhs ? [l.uhs * 30 * 0.45 * 250 * 0.55 * 0.16 * 0.15, l.uhs * 30 * 0.57 * 600 * 0.55 * 0.16 * 0.15] : null',
-        aviso: 'Estimativa grosseira por nº de quartos, ocupação de Gramado e faixa de diária (premissa). Só serve para ordenar; o número real sai do Raio-X.'
+        aviso: 'Estimativa grosseira por nº de quartos, ocupaçêo de Gramado e faixa de diária (premissa). Só serve para ordenar; o número real sai do Raio-X.'
       },
       conferir: [
         { rotulo: 'Booking', busca: 'site:booking.com {nome} {cidade}' },
@@ -240,12 +240,12 @@
         demanda: 'Vi que {nome} tem nota {nota} com {avaliacoes} avaliações no Google — hóspede vocês têm.',
         conheco_local: 'Conheço {nome}, em {local}.',
         conheco: 'Conheço {nome}.',
-        sem_canal: 'Não encontrei como reservar direto no site de vocês sem passar por site de reserva ou mandar mensagem — quem já conhece a casa acaba reservando pela OTA.',
+        sem_canal: 'Nêo encontrei como reservar direto no site de vocês sem passar por site de reserva ou mandar mensagem — quem já conhece a casa acaba reservando pela OTA.',
         com_canal: 'Vi que vocês já têm reserva direta no site — o ponto é quanto da receita ainda paga 15–18% de OTA, e por onde volta quem já se hospedou.',
-        sem_fidelidade: 'Também não vi nada para quem volta: hóspede satisfeito não tem motivo para reservar direto da próxima vez.',
-        convite: 'Faço um diagnóstico de 40 minutos que mostra, em reais por mês, quanto está escapando em comissão de OTA de hóspede que já é seu, quarto vazio na baixa e taxa de cartão — sem mexer na paridade com a Booking. Sem custo: se não aparecer pelo menos R$ 3 mil por mês, eu mesmo digo que não vale mexer. Qual dia é mais tranquilo?'
+        sem_fidelidade: 'Também nêo vi nada para quem volta: hóspede satisfeito nêo tem motivo para reservar direto da próxima vez.',
+        convite: 'Faço um diagnóstico de 40 minutos que mostra, em reais por mês, quanto está escapando em comissêo de OTA de hóspede que já é seu, quarto vazio na baixa e taxa de cartêo — sem mexer na paridade com a Booking. Sem custo: se nêo aparecer pelo menos R$ 3 mil por mês, eu mesmo digo que nêo vale mexer. Qual dia é mais tranquilo?'
       },
-      abordagem: 'Pelo que vi, a casa vende bem pelos sites de reserva. O ponto é que hóspede que volta, ou que já achou vocês no Google, também paga comissão — e isso se recupera sem baixar preço no site, que a Booking não permite.'
+      abordagem: 'Pelo que vi, a casa vende bem pelos sites de reserva. O ponto é que hóspede que volta, ou que já achou vocês no Google, também paga comissêo — e isso se recupera sem baixar preço no site, que a Booking nêo permite.'
     }
   };
 

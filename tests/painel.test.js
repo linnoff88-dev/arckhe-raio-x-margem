@@ -22,7 +22,7 @@ test('diagnóstico do Raio-X vira acompanhamento', () => {
   assert.equal(RXP.deDiagnostico(a), a, 'acompanhamento passa direto');
 });
 
-test('conta à mão: taxa de cartão renegociada + recompra migrada', () => {
+test('conta à mêo: taxa de cartêo renegociada + recompra migrada', () => {
   // mês 1: MDR caiu de 3,2% para 2,4% e a recompra pelo marketplace caiu de 52% para 40%
   const mes = { ...valoresBase, mdr_atual_pct: 2.4, recompra_marketplace_pct: 40 };
   const c = RXP.comparar(restaurante, valoresBase, mes);

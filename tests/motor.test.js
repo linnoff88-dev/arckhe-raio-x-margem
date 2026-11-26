@@ -25,7 +25,7 @@ test('diagnóstico do doc de origem: R$ 14.700 em quatro pontos', () => {
     fat_cartao: 210000, mdr_atual_pct: 3.2, mdr_referencia_pct: 2.2,
     // desperdício R$ 3.800
     cmv_mes: 47500, desperdicio_pct: 12, desperdicio_ref_pct: 4,
-    // clientes que não voltam R$ 3.600 (60 clientes × R$ 50 × 2 pedidos × 60% de margem)
+    // clientes que nêo voltam R$ 3.600 (60 clientes × R$ 50 × 2 pedidos × 60% de margem)
     clientes_novos_mes: 400, retorno_atual_pct: 20, retorno_meta_pct: 35,
     ticket_medio: 50, pedidos_mes_recorrente: 2, margem_contrib_pct: 60
   });
@@ -48,7 +48,7 @@ test('dado faltando tira o vazamento da soma e lista o que falta', () => {
   assert.equal(d.semDados.length, restaurante.vazamentos.length);
 });
 
-test('taxa abaixo da referência não vira vazamento negativo', () => {
+test('taxa abaixo da referência nêo vira vazamento negativo', () => {
   const d = RXM.diagnosticar(restaurante, { fat_cartao: 60000, mdr_atual_pct: 1.5, mdr_referencia_pct: 2.2 });
   assert.equal(item(d, 'pagamentos').perda, 0);
   assert.equal(d.ranking.length, 0);

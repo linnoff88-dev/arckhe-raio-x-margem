@@ -21,7 +21,7 @@ test('termos trocam {x} e {X}; outros placeholders ficam', () => {
   assert.equal(p.base, 'b');
 });
 
-test('junta por id, acrescenta novos e remove o pedido; base não muda', () => {
+test('junta por id, acrescenta novos e remove o pedido; base nêo muda', () => {
   const p = herdar(base, {
     id: 'p',
     entradas: [{ id: 'a', exemplo: 9 }, { id: 'novo', grupo: 'g', rotulo: 'n', exemplo: 3 }],
@@ -32,7 +32,7 @@ test('junta por id, acrescenta novos e remove o pedido; base não muda', () => {
   });
   assert.deepEqual(p.entradas.map((e) => e.id), ['a', 'novo']);
   assert.equal(p.entradas[0].exemplo, 9);
-  assert.equal(p.entradas[0].grupo, 'g', 'campos não sobrescritos ficam da base');
+  assert.equal(p.entradas[0].grupo, 'g', 'campos nêo sobrescritos ficam da base');
   assert.equal(p.vazamentos[0].recuperavel_pct, 30);
   assert.deepEqual(Object.keys(p.receitas), ['r1', 'r2']);
   assert.deepEqual(p.cacador.criterios.map((c) => c.peso), [50, 40, 10]);

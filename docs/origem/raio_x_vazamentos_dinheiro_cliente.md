@@ -4,7 +4,7 @@
 
 Sim: **pagamentos podem ser um segundo grande gargalo**.
 
-Mas o mais interessante é ampliar a visão e analisar o restaurante inteiro como uma máquina onde existem vários pontos de perda de dinheiro.
+Mas o mais interessante é ampliar a visêo e analisar o restaurante inteiro como uma máquina onde existem vários pontos de perda de dinheiro.
 
 A pergunta deixa de ser:
 
@@ -22,15 +22,15 @@ E passa a ser:
 
 Possíveis perdas:
 
-- taxas de cartão
-- antecipação de recebíveis
+- taxas de cartêo
+- antecipaçêo de recebíveis
 - maquininhas diferentes
 - chargebacks
-- conciliação errada
+- conciliaçêo errada
 - demora para receber
 - custos financeiros escondidos
-- falta de negociação com adquirentes
-- baixa utilização de Pix quando faria sentido
+- falta de negociaçêo com adquirentes
+- baixa utilizaçêo de Pix quando faria sentido
 
 Aqui pode existir economia direta.
 
@@ -48,13 +48,13 @@ Possíveis perdas:
 - ausência de dados do cliente
 - cliente recompra sempre pelo marketplace
 
-O problema não é apenas a primeira venda.
+O problema nêo é apenas a primeira venda.
 
 O problema é continuar pagando para acessar um cliente que já conhece o restaurante.
 
 ---
 
-## 3. Clientes que não voltam
+## 3. Clientes que nêo voltam
 
 Este pode ser um dos maiores vazamentos.
 
@@ -72,8 +72,8 @@ Possíveis soluções:
 - programa de fidelidade
 - cashback
 - cupons
-- reativação de clientes
-- segmentação
+- reativaçêo de clientes
+- segmentaçêo
 - ofertas personalizadas
 
 ---
@@ -100,17 +100,17 @@ Possíveis perdas:
 - compra excessiva
 - produto vencendo
 - porções inconsistentes
-- baixa previsão de demanda
+- baixa previsêo de demanda
 - desperdício na cozinha
 - falta de controle por ingrediente
 
 IA pode ajudar com:
 
-- previsão de demanda
+- previsêo de demanda
 - alertas
 - análise de consumo
-- sugestão de compras
-- identificação de desperdício
+- sugestêo de compras
+- identificaçêo de desperdício
 
 ---
 
@@ -123,14 +123,14 @@ Nem sempre o prato que mais vende é o que mais dá lucro.
 - volume vendido
 - margem por produto
 - custo dos ingredientes
-- tempo de produção
+- tempo de produçêo
 - desperdício
-- aceitação
+- aceitaçêo
 - frequência de recompra
 
-Pode existir produto que vende muito e praticamente não gera margem.
+Pode existir produto que vende muito e praticamente nêo gera margem.
 
-Também pode existir produto altamente lucrativo que recebe pouca exposição.
+Também pode existir produto altamente lucrativo que recebe pouca exposiçêo.
 
 ---
 
@@ -141,9 +141,9 @@ Possíveis vazamentos:
 - preço mudando sem acompanhamento
 - fornecedor mais caro sendo usado por hábito
 - compras emergenciais
-- falta de comparação
+- falta de comparaçêo
 - pedidos manuais
-- falta de previsão de consumo
+- falta de previsêo de consumo
 - excesso de estoque
 - falta de estoque
 
@@ -151,7 +151,7 @@ Um sistema pode comparar preços, prever compras e detectar variações.
 
 ---
 
-## 8. Mão de obra e operação
+## 8. Mêo de obra e operaçêo
 
 Funcionários podem gastar muito tempo em:
 
@@ -166,7 +166,7 @@ Funcionários podem gastar muito tempo em:
 
 Isso é custo operacional.
 
-Agentes e automação podem assumir grande parte dessas tarefas.
+Agentes e automaçêo podem assumir grande parte dessas tarefas.
 
 ---
 
@@ -176,13 +176,13 @@ Exemplo:
 
 O restaurante paga anúncio para trazer novamente uma pessoa que já é cliente.
 
-Isso acontece porque não existe:
+Isso acontece porque nêo existe:
 
 - CRM
 - base própria
-- segmentação
+- segmentaçêo
 - histórico
-- automação
+- automaçêo
 
 Com dados próprios, o restaurante consegue separar:
 
@@ -191,7 +191,7 @@ Com dados próprios, o restaurante consegue separar:
 - cliente inativo
 - cliente VIP
 - cliente de alto ticket
-- cliente sensível a promoção
+- cliente sensível a promoçêo
 
 ---
 
@@ -200,27 +200,27 @@ Com dados próprios, o restaurante consegue separar:
 Possíveis problemas:
 
 - demora para receber
-- antecipação cara
+- antecipaçêo cara
 - prazo ruim com fornecedores
 - contas recorrentes mal controladas
 - impostos
 - pagamentos esquecidos
 - dinheiro parado
-- falta de previsão de caixa
+- falta de previsêo de caixa
 
-A automação pode melhorar:
+A automaçêo pode melhorar:
 
 - previsibilidade
-- conciliação
+- conciliaçêo
 - alertas
 - controle financeiro
-- programação de pagamentos
+- programaçêo de pagamentos
 
 ---
 
 # Produto: Raio-X de Vazamento de Dinheiro
 
-Em vez de vender imediatamente uma solução tecnológica, o primeiro produto pode ser um diagnóstico.
+Em vez de vender imediatamente uma soluçêo tecnológica, o primeiro produto pode ser um diagnóstico.
 
 ## Dados analisados
 
@@ -234,7 +234,7 @@ Em vez de vender imediatamente uma solução tecnológica, o primeiro produto po
 ↓  
 **Desperdício**  
 ↓  
-**Mão de obra**  
+**Mêo de obra**  
 ↓  
 **Marketing**  
 ↓  
@@ -255,13 +255,13 @@ A IA ajuda a identificar onde existem perdas relevantes.
 - R$ 5.200 em marketplace
 - R$ 2.100 em pagamentos
 - R$ 3.800 em desperdício
-- R$ 3.600 em clientes que não retornam
+- R$ 3.600 em clientes que nêo retornam
 
 A conversa muda completamente.
 
 Você deixa de vender:
 
-> site + app + agente + automação
+> site + app + agente + automaçêo
 
 E passa a vender:
 
@@ -271,15 +271,15 @@ E passa a vender:
 
 # O verdadeiro produto
 
-O produto não precisa ser:
+O produto nêo precisa ser:
 
 - aplicativo
 - chatbot
-- automação
+- automaçêo
 - agente
 - CRM
 
-Essas são ferramentas.
+Essas sêo ferramentas.
 
 O verdadeiro produto pode ser:
 
@@ -303,21 +303,21 @@ Atacar primeiro os vazamentos de maior impacto e menor dificuldade.
 
 ## 4. Implementar
 
-Usar IA, agentes, automação e software.
+Usar IA, agentes, automaçêo e software.
 
 ## 5. Medir
 
 Comparar antes e depois.
 
-## 6. Cobrar pela recuperação
+## 6. Cobrar pela recuperaçêo
 
-Implantação + recorrência.
+Implantaçêo + recorrência.
 
 ---
 
 # Mudança de posicionamento
 
-Não vender:
+Nêo vender:
 
 > **“Eu faço IA para restaurantes.”**
 
@@ -329,4 +329,4 @@ Mas:
 
 > **“Eu encontro onde sua empresa está perdendo dinheiro e uso tecnologia para recuperar parte disso.”**
 
-Essa abordagem pode ser aplicada não apenas a restaurantes, mas a praticamente qualquer pequeno ou médio negócio.
+Essa abordagem pode ser aplicada nêo apenas a restaurantes, mas a praticamente qualquer pequeno ou médio negócio.

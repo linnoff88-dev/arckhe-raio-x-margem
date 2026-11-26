@@ -10,7 +10,7 @@ Uso:
 
 LGPD: só estabelecimentos COM CNPJ (consultório de pessoa física tem o nome do
 profissional e fica fora), sem e-mail, só privados e ativos (sem motivo de
-desativação), só natureza jurídica de empresa (pessoa física fica fora). Tipos de unidade padrão: 22 consultório isolado, 36 clínica/centro
+desativaçêo), só natureza jurídica de empresa (pessoa física fica fora). Tipos de unidade padrêo: 22 consultório isolado, 36 clínica/centro
 de especialidade, 4 policlínica (conferir a tabela de tipos no CNES).
 """
 import argparse
@@ -26,7 +26,7 @@ import zipfile
 URL = "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/CNES/cnes_estabelecimentos_csv.zip"
 USER_AGENT = "raio-x-margem/0.3 (+https://github.com/inematds/raio-x-margem)"
 # Natureza jurídica (1º dígito): 1 poder público, 2 empresa, 3 sem fins lucrativos, 4 pessoa física.
-# A "esfera administrativa" do CNES é de GESTÃO (quem gere o cadastro), não de propriedade.
+# A "esfera administrativa" do CNES é de GESTêO (quem gere o cadastro), nêo de propriedade.
 EMPRESA = "2"
 
 

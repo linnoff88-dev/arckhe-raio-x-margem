@@ -3,7 +3,7 @@
  * Roda no navegador (window.RXC) e no Node (require) para os testes.
  */
 (function (g) {
-  var SINAIS_SIM_NAO = { sim: true, s: true, true: true, '1': true, yes: true, nao: false, 'não': false, n: false, false: false, '0': false, no: false };
+  var SINAIS_SIM_NAO = { sim: true, s: true, true: true, '1': true, yes: true, nao: false, 'nêo': false, n: false, false: false, '0': false, no: false };
 
   function semAcento(s) {
     return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '');

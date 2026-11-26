@@ -2,8 +2,8 @@
 """Lista empresas de um setor (restaurantes, hotéis…) por município/bairro pelos dados abertos do CNPJ (Receita Federal).
 
 Dados públicos oficiais, reuso livre. Baixa os arquivos e filtra DURANTE o
-download (não grava os zips): ~7 GB de tráfego na 1ª vez por município; depois
-usa o cache de dados/ (só as linhas de alimentação do município).
+download (nêo grava os zips): ~7 GB de tráfego na 1ª vez por município; depois
+usa o cache de dados/ (só as linhas de alimentaçêo do município).
 
 Uso:
   python3 coletor/cnpj.py --uf PR --municipio 7535 --cidade Curitiba --bairro BATEL \
@@ -12,9 +12,9 @@ Uso:
   python3 coletor/cnpj.py --uf RS --municipio 8681,8585 --cidade Gramado,Canela \
       --grupo hospedagem --cnaes 5510801,5510802,5590601,5590603,5590699 --saida dados/cnpj-serra.json
 
-Código de município é o da RECEITA (não IBGE): Curitiba = 7535. Ver Municipios.zip.
+Código de município é o da RECEITA (nêo IBGE): Curitiba = 7535. Ver Municipios.zip.
 LGPD: guarda só dados da empresa (nome fantasia, CNPJ, endereço, telefone
-comercial, porte). Não guarda e-mail nem razão social de MEI (costuma ter nome/CPF).
+comercial, porte). Nêo guarda e-mail nem razêo social de MEI (costuma ter nome/CPF).
 """
 import argparse
 import csv
@@ -51,7 +51,7 @@ def mes_mais_recente():
     x = requisitar(BASE, "PROPFIND", {"Depth": "1"}).read().decode()
     meses = sorted(set(re.findall(r"/(\d{4}-\d{2})/</d:href>", x)))
     if not meses:
-        raise SystemExit("Não achei pastas AAAA-MM no compartilhamento da Receita (o endereço pode ter mudado).")
+        raise SystemExit("Nêo achei pastas AAAA-MM no compartilhamento da Receita (o endereço pode ter mudado).")
     return meses[-1]
 
 
@@ -124,7 +124,7 @@ def cache_municipio(mes, uf, municipios, cnaes, pasta, grupo):
 
 
 def complementar(mes, basicos, pasta, nome_cache):
-    """Porte/razão social (Empresas) e MEI (Simples) só para os CNPJs pedidos; com cache."""
+    """Porte/razêo social (Empresas) e MEI (Simples) só para os CNPJs pedidos; com cache."""
     caminho = os.path.join(pasta, nome_cache)
     info = {}
     if os.path.exists(caminho):
@@ -164,7 +164,7 @@ def main():
     ap.add_argument("--grupo", default="alimentacao", help="nome do grupo de CNAEs (só para o cache)")
     ap.add_argument("--somente", help="CNAEs a manter na SAÍDA (subconjunto do grupo; ex.: só saúde de um cache de serviços)")
     ap.add_argument("--cnaes", default=",".join(CNAES_PADRAO))
-    ap.add_argument("--mes", help="AAAA-MM (padrão: mais recente)")
+    ap.add_argument("--mes", help="AAAA-MM (padrêo: mais recente)")
     ap.add_argument("--todas-situacoes", action="store_true", help="inclui baixadas/inaptas")
     ap.add_argument("--cache", default="dados")
     ap.add_argument("--saida", required=True)

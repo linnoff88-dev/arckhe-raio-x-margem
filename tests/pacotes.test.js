@@ -49,7 +49,7 @@ for (const p of pacotes) {
 const hotel = require('../setores/hotel.js');
 const perto = (a, b) => assert.ok(Math.abs(a - b) < 0.01, `${a} ≠ ${b}`);
 
-test('hotel: contas à mão do exemplo (pousada 30 UHs)', () => {
+test('hotel: contas à mêo do exemplo (pousada 30 UHs)', () => {
   const v = Object.fromEntries(hotel.entradas.map((e) => [e.id, e.exemplo]));
   const d = RXM.diagnosticar(hotel, v);
   const de = (id) => d.itens.find((r) => r.id === id).perda;
@@ -80,7 +80,7 @@ test('hotel: com motor de reserva, abordagem fala da fatia que ainda vai pela OT
   assert.match(t, /15–18%/);
 });
 
-test('hotel: abordagem fala de OTA e paridade, não de iFood', () => {
+test('hotel: abordagem fala de OTA e paridade, nêo de iFood', () => {
   const t = RXC.abordagem(hotel, RXC.normalizarLead(hotel, { nome: 'Pousada X', cidade: 'Canela', sinais: { marketplace: true, pedido_proprio: false, fidelidade: false } }));
   assert.match(t, /Booking/);
   assert.match(t, /em Canela/);
@@ -101,20 +101,20 @@ test('nenhum {termo} sobra sem troca nos pacotes', () => {
   }
 });
 
-test('clínica: herda da base, troca termos e calcula à mão', () => {
+test('clínica: herda da base, troca termos e calcula à mêo', () => {
   assert.equal(clinica.base, 'servicos');
-  assert.match(clinica.vazamentos.find((v) => v.id === 'retorno').nome, /^Paciente que não volta/);
+  assert.match(clinica.vazamentos.find((v) => v.id === 'retorno').nome, /^Paciente que nêo volta/);
   assert.equal(clinica.vazamentos.some((v) => v.id === 'adicional'), false, 'adicional removido');
   const d = exemplo(clinica);
   perto(perda(d, 'faltas'), 400 * 0.09 * 250 * 0.6);            // 5.400
   perto(perda(d, 'glosa'), 30000 * 0.04);                         // 1.200
   perto(perda(d, 'orcamentos'), 40 * 0.10 * 1800 * 0.6);          // 4.320
-  perto(perda(d, 'plataforma'), 0);                               // mensalidade, não comissão
+  perto(perda(d, 'plataforma'), 0);                               // mensalidade, nêo comissêo
   const alertas = RXC.pontuar(clinica, RXC.normalizarLead(clinica, { nome: 'X', cnae: '8630504' })).alertas;
   assert.ok(alertas.some((a) => /CFO/.test(a)));
 });
 
-test('salão: retorno é o vazamento-chave, clube pesa 25 no Caçador', () => {
+test('salêo: retorno é o vazamento-chave, clube pesa 25 no Caçador', () => {
   const d = exemplo(salao);
   perto(perda(d, 'retorno'), 120 * 0.15 * 80 * 1.5 * 0.45);      // 972
   perto(perda(d, 'faltas'), 900 * 0.06 * 80 * 0.45);             // 1.944

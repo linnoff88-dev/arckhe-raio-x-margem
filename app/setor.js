@@ -1,13 +1,13 @@
 /*
- * Escolha do pacote de setor nas telas: ?setor=<id> na URL, senão o último
- * usado neste navegador, senão o primeiro carregado. Monta o seletor em
+ * Escolha do pacote de setor nas telas: ?setor=<id> na URL, senêo o último
+ * usado neste navegador, senêo o primeiro carregado. Monta o seletor em
  * #seletor-setor e recarrega a página ao trocar.
  */
 (function (g) {
   function escolher() {
     var setores = g.RXM_SETORES || {};
     // idioma = mercado: mostra os pacotes do idioma da interface (pt → BR, es → LATAM, en → GLOBAL);
-    // se o mercado ainda não tem pacote, mostra todos (o rótulo indica o mercado de cada um)
+    // se o mercado ainda nêo tem pacote, mostra todos (o rótulo indica o mercado de cada um)
     var lang = (g.RXM_I18N && g.RXM_I18N.lang) || 'pt';
     var todos = Object.keys(setores);
     var doIdioma = todos.filter(function (k) { return (setores[k].idioma || 'pt').slice(0, 2) === lang; });

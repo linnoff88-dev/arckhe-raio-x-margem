@@ -1,13 +1,13 @@
 /*
- * Motor do gerador de proposta — monta escopo, preço sugerido e medição a partir do Raio-X.
+ * Motor do gerador de proposta — monta escopo, preço sugerido e mediçêo a partir do Raio-X.
  * Roda no navegador (window.RXPR) e no Node (require) para os testes. Usa o motor do Raio-X.
  *
  * Regra de preço do kit (kit-comercial/precificacao.md): tudo somado ≤ 1/3 do recuperável mensal.
- * "Tudo somado" = mensalidade + implantação diluída em 6 meses (o horizonte do "recuperável").
+ * "Tudo somado" = mensalidade + implantaçêo diluída em 6 meses (o horizonte do "recuperável").
  */
 (function (g) {
   var RXM = g.RXM || (typeof require !== 'undefined' && require('./motor.js'));
-  var HORIZONTE = 6;          // meses do "recuperável" e da diluição da implantação
+  var HORIZONTE = 6;          // meses do "recuperável" e da diluiçêo da implantaçêo
   var TETO = 1 / 3;           // custo mensal equivalente ≤ 1/3 do recuperável mensal
   var ATRIBUIVEIS = ['pagamentos', 'antecipacao'];  // bônus só sobre o que dá para provar com documento
 
@@ -37,7 +37,7 @@
       .sort(function (a, b) { return a.prazo - b.prazo; });   // o mais rápido primeiro paga o resto
     var recuperavel = prioridades.reduce(function (s, r) { return s + r.recuperavel; }, 0);
     var perda = prioridades.reduce(function (s, r) { return s + r.perda; }, 0);
-    // Sugestão: implantação ≈ metade do recuperável mensal de cada módulo; mensalidade ≈ 15% do recuperável.
+    // Sugestêo: implantaçêo ≈ metade do recuperável mensal de cada módulo; mensalidade ≈ 15% do recuperável.
     // Assim o custo mensal equivalente fica em ~0,15 + 0,5×n/6 ≤ 1/3 para até 2 módulos; acima disso, ajustar() corta.
     modulos.forEach(function (m) { m.preco = arredondar(m.recuperavel * 0.5); });
     var proposta = {
@@ -54,7 +54,7 @@
     return ajustar(proposta);
   }
 
-  // Se a sugestão passar do teto, reduz implantação e mensalidade na mesma proporção.
+  // Se a sugestêo passar do teto, reduz implantaçêo e mensalidade na mesma proporçêo.
   function ajustar(p) {
     var a = avaliar(p);
     if (a.dentroDoTeto || a.custoMensal === 0) return p;
@@ -76,7 +76,7 @@
       custoMensal: custoMensal,
       teto: recuperavel * TETO,
       dentroDoTeto: custoMensal <= recuperavel * TETO + 0.01,
-      payback: liquido > 0 ? implantacao / liquido : null,   // meses para a implantação se pagar
+      payback: liquido > 0 ? implantacao / liquido : null,   // meses para a implantaçêo se pagar
       liquidoMensal: liquido
     };
   }
