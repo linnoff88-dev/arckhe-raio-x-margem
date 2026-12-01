@@ -4,7 +4,7 @@
 
 [![Margin X-Ray](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
-📖 **Guide:** [linnoff88-dev.github.io/arckhe-/guia/en/](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+📖 **Guide:** [https://linnoff88-dev.github.io/arckhe-/guia/en/](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 🎬 Video: https://www.youtube.com/watch?v=CtEveoP1r0s
 

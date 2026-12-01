@@ -203,7 +203,7 @@
 <span class="s">https://linnoff88-dev.github.io/arckhe-/app/</span>
 <span class="c"># ou local</span>
 <span class="k">git clone</span> https://github.com/linnoff88-dev/raio-x-margem
-<span class="k">xdg-open</span> raio-x-margem/app/index.html</pre></div>
+<span class="k">xdg-open</span> arckhe-raio-x-margem/app/index.html</pre></div>
     <div class="card"><h3>Coletar leads</h3><p>Python 3 e Node, sem bibliotecas extras. O CNPJ baixa ~7 GB filtrando no caminho (só o cache do setor fica no disco).</p><pre><span class="k">python3</span> --version   <span class="c"># 3.10+</span>
 <span class="k">node</span> --version      <span class="c"># 18+</span></pre></div>
     <div class="card"><h3>Opcionais</h3><p>Busca de site/Instagram pelo Firecrawl (gasta crédito, só com <code>--confirmar</code>) e revisêo dos sinais por IA pela assinatura (<code>claude</code> ou <code>codex</code>), sem chave de API.</p><pre><span class="k">export</span> FIRECRAWL_API_KEY=...   <span class="c"># opcional</span>
@@ -267,7 +267,7 @@
 <pre><span class="s">app/painel.html</span>  →  <span class="k">Abrir diagnóstico</span> (o .json do passo 5)  →  <span class="k">Lançar mês</span>  <span class="c"># antes × depois, % da meta, acumulado e bônus</span></pre>
   </div></div>
 
-  <div class="card" style="margin-top:22px;border-color:var(--amb)"><h3>⚖️ Dentro das regras</h3><p>O kit nêo raspa Google Maps, Instagram nem iFood (os termos proíbem), nêo usa contato de cliente vindo de marketplace e só guarda dados de empresa (LGPD). Clínica segue o conselho profissional: dentista nêo anuncia preço nem faz "indique e ganhe". Tudo com trecho e link em <a href="https://github.com/linnoff88-dev/raio-x-margem/blob/main/docs/TERMOS.md" target="_blank" rel="noopener">docs/TERMOS.md</a>.</p></div>
+  <div class="card" style="margin-top:22px;border-color:var(--amb)"><h3>⚖️ Dentro das regras</h3><p>O kit nêo raspa Google Maps, Instagram nem iFood (os termos proíbem), nêo usa contato de cliente vindo de marketplace e só guarda dados de empresa (LGPD). Clínica segue o conselho profissional: dentista nêo anuncia preço nem faz "indique e ganhe". Tudo com trecho e link em <a href="https://github.com/linnoff88-dev/arckhe-raio-x-margem/blob/main/docs/TERMOS.md" target="_blank" rel="noopener">docs/TERMOS.md</a>.</p></div>
 </div></section>
 
 <section id="fontes"><div class="wrap">
@@ -279,13 +279,13 @@
     <thead><tr><th>Fonte</th><th>Traria</th><th>O que impede</th><th>No lugar</th></tr></thead>
     <tbody><tr><td><b>Google Maps</b></td><td>nota, avaliações, telefone, horário</td><td>Termos do Maps Platform 3.2.3 (sem raspagem)</td><td>conferência no Caçador · Places API (só place_id) · Perfil da Empresa do dono</td></tr><tr><td><b>Instagram</b></td><td>atividade, posts, seguidores</td><td>Termos do Instagram e da Meta (coleta automatizada)</td><td>@ do site do negócio · conferência · API Business Discovery · Insights do dono</td></tr><tr><td><b>Apps de delivery</b></td><td>presença, nota, preço</td><td>Termos do iFood §8 e de cada app</td><td>link no site do restaurante · busca web · relatório do portal do parceiro</td></tr><tr><td><b>Sites de reserva</b></td><td>presença, nota, preço</td><td>Booking A15.2, Airbnb 11.1, Tripadvisor</td><td>Cadastur · site do hotel · extranet da OTA com o dono</td></tr></tbody>
   </table></div>
-  <div class="card" style="margin-top:18px;border-color:var(--amb)"><p><b>Coleta automática, toda com fonte aberta:</b> tela <a href="../app/coletar.html">Coletar</a> (com <code>python3 coletor/servidor.py</code>) ou um comando: <code>bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba --bairro Batel</code>.</p><p><a href="https://github.com/linnoff88-dev/raio-x-margem/blob/main/docs/FONTES-E-LIMITES.md" target="_blank" rel="noopener">Relatório completo: Fontes e limites</a></p></div>
+  <div class="card" style="margin-top:18px;border-color:var(--amb)"><p><b>Coleta automática, toda com fonte aberta:</b> tela <a href="../app/coletar.html">Coletar</a> (com <code>python3 coletor/servidor.py</code>) ou um comando: <code>bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba --bairro Batel</code>.</p><p><a href="https://github.com/linnoff88-dev/arckhe-raio-x-margem/blob/main/docs/FONTES-E-LIMITES.md" target="_blank" rel="noopener">Relatório completo: Fontes e limites</a></p></div>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Exemplos</span>
   <h2>O que saiu do piloto</h2>
-  <p class="sub">Rodado em 01–02/10/2026 no Batel (Curitiba) e em Gramado e Canela (RS). Relatório completo em <a href="https://github.com/linnoff88-dev/raio-x-margem/blob/main/docs/PILOTO-2026-10.md" target="_blank" rel="noopener">docs/PILOTO-2026-10.md</a>.</p>
+  <p class="sub">Rodado em 01–02/10/2026 no Batel (Curitiba) e em Gramado e Canela (RS). Relatório completo em <a href="https://github.com/linnoff88-dev/arckhe-raio-x-margem/blob/main/docs/PILOTO-2026-10.md" target="_blank" rel="noopener">docs/PILOTO-2026-10.md</a>.</p>
   <div class="ex">
     <figure><img src="assets/raiox-pt.jpg" alt="Raio-X preenchido com o exemplo de restaurante" loading="lazy"><figcaption>Raio-X do exemplo de restaurante: R$ 19.238/mês de vazamento em 9 pontos, ordenados por prioridade.</figcaption></figure>
     <figure><img src="assets/cacador-pt.jpg" alt="Caçador de leads com uma pousada pontuada" loading="lazy"><figcaption>Caçador no setor hotel: pontuaçêo, sinais conferidos, potencial por número de quartos e abordagem pronta.</figcaption></figure>
