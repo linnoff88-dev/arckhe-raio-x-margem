@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Margin X-Ray](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/en/)
+[![Margin X-Ray](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/en/)
 
 📖 **Guide:** [https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/en/](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/en/)
 
@@ -91,4 +91,4 @@ Nothing leaves the browser. The client's numbers stay in the local draft and in 
 
 ---
 
-An open project by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · [MIT](LICENSE) license · version 0.8.1
+An open project by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-raio-x-margem/arckhe-ai/) · [MIT](LICENSE) license · version 0.8.1

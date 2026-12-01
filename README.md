@@ -1,10 +1,5 @@
 # Raio-X de Margem
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 [![Raio-X de Margem](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/)
@@ -83,5 +78,4 @@ Nada sai do navegador. Os números do cliente ficam no rascunho local e no `.jso
 
 ---
 
-Projeto aberto da [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · licença [MIT](LICENSE) · versão 0.8.1
-
+Projeto aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-raio-x-margem) · licença [MIT](LICENSE) · versão 0.8.1

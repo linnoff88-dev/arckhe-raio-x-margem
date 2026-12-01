@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Radiografía de Margen](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/es/)
+[![Radiografía de Margen](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/es/)
 
 📖 **Guía:** https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/es/
 
@@ -88,4 +88,4 @@ Nada sale del navegador. Los números del cliente quedan en el borrador local y 
 
 ---
 
-Proyecto abierto de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · licencia [MIT](LICENSE) · versión 0.8.1
+Proyecto abierto de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-raio-x-margem/arckhe-ai/) · licencia [MIT](LICENSE) · versión 0.8.1
