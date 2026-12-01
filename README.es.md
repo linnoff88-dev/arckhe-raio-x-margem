@@ -2,9 +2,9 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Radiografía de Margen](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Radiografía de Margen](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/es/)
 
-📖 **Guía:** https://linnoff88-dev.github.io/arckhe-/guia/es/
+📖 **Guía:** https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/es/
 
 🎬 Video: https://www.youtube.com/watch?v=CtEveoP1r0s
 
@@ -35,7 +35,7 @@ bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba --limite 30 
 
 Los recolectores de registros hoy cubren Brasil; en otros países empiece por OpenStreetMap (`coletor/osm.py`) más un CSV del registro local.
 
-**Se podría raspar Google Maps, Instagram, apps de delivery y sitios de reserva — el kit no lo hace**, porque los términos lo prohíben y el riesgo cae en usted y en su cliente. Cada fuente tiene un camino alternativo (dato del dueño, registros oficiales, señal indirecta, API oficial, verificación asistida): **[docs/es/FONTES-E-LIMITES.md](docs/es/FONTES-E-LIMITES.md)** · en la guía: [Fuentes y límites](https://linnoff88-dev.github.io/arckhe-/guia/es/#fontes).
+**Se podría raspar Google Maps, Instagram, apps de delivery y sitios de reserva — el kit no lo hace**, porque los términos lo prohíben y el riesgo cae en usted y en su cliente. Cada fuente tiene un camino alternativo (dato del dueño, registros oficiales, señal indirecta, API oficial, verificación asistida): **[docs/es/FONTES-E-LIMITES.md](docs/es/FONTES-E-LIMITES.md)** · en la guía: [Fuentes y límites](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/es/#fontes).
 
 ## Cómo usarlo con un cliente (6 pasos)
 
@@ -88,4 +88,4 @@ Nada sale del navegador. Los números del cliente quedan en el borrador local y 
 
 ---
 
-Proyecto abierto de [ARCKHÉ AI](https://ARCKHÉ AI) · licencia [MIT](LICENSE) · versión 0.8.1
+Proyecto abierto de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · licencia [MIT](LICENSE) · versión 0.8.1

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-raio-x-margem — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-raio-x-margem/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-raio-x-margem</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-raio-x-margem/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Raio-X de Margem</h1>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<p><a href="https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/"><img src="capa/capa.png" alt="[Raio-X de Margem"></a></p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo (landing + passo a passo): <strong>https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/</strong> · App online: <strong>https://linnoff88-dev.github.io/arckhe-raio-x-margem/app/</strong></p>
+<p>🎬 Vídeo: https://www.youtube.com/watch?v=CtEveoP1r0s</p>
+<p><strong>Kit aberto para encontrar onde um negócio perde dinheiro, mostrar em reais, corrigir e provar o que voltou.</strong></p>
+<p>Setores: <strong>restaurante, hotel/pousada, clínica, salão</strong> (e o modelo genérico "serviços com agenda"), em três mercados: <strong>Brasil (PT), América Latina (ES) e global (EN)</strong>.</p>
+<p>> Não vende IA. Não vende aplicativo. Vende <strong>menos perda, mais margem, mais controle e mais recorrência.</strong></p>
+<h2>Achar o cliente: Caçador de Margem</h2>
+<p><code>coletor/</code> monta a lista de restaurantes de um bairro com <strong>fontes abertas</strong> (CNPJ da Receita + OpenStreetMap + site do próprio restaurante, IA pela assinatura opcional) e <code>app/cacador.html</code> pontua, estima o potencial, gera a abordagem e acompanha cada lead até o Raio-X. Passo a passo em <a href="coletor/README.md"><code>coletor/README.md</code></a>.</p>
+<h2>Coletar leads (em massa) e os limites</h2>
+<p>Um formulário ou um comando por bairro e setor — lista com fontes abertas, junta, prioriza por nome de fachada e enriquece:</p>
+<pre>
+python3 coletor/servidor.py          # tela em http://127.0.0.1:8790/app/coletar.html
+bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba --bairro Batel --limite 30 --ia claude
+</pre>
+<p><strong>Daria para raspar Google Maps, Instagram, apps de delivery e sites de reserva — o kit não raspa</strong>, porque os termos proíbem e o risco cai em você e no cliente. Para cada fonte há um caminho alternativo (dado do dono, cadastro oficial, sinal indireto, API oficial, conferência assistida): <strong><a href="docs/FONTES-E-LIMITES.md">docs/FONTES-E-LIMITES.md</a></strong> · no guia: <a href="https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/#fontes">Fontes e limites</a>.</p>
+<h2>Como usar num cliente (6 passos)</h2>
+<p>1. <strong>Abra <code>app/index.html</code></strong> no navegador (duplo clique; funciona offline, sem instalar nada).</p>
+<p>2. <strong>Preencha com o dono</strong>, com extrato do marketplace e da maquininha abertos. Campo que ele não sabe fica vazio.</p>
+<p>3. <strong>Imprima o relatório</strong> (botão *Imprimir relatório / PDF*) e <strong>salve o diagnóstico</strong> (.json) — essa é a base "antes".</p>
+<p>4. <strong>Abra a receita</strong> do vazamento de maior prioridade em <a href="docs/modulos/"><code>docs/modulos/</code></a>.</p>
+<p>5. <strong>Implante</strong> seguindo o checklist da receita (caminho SaaS pronto ou stack própria).</p>
+<p>6. <strong>Meça</strong> todo mês no <strong>Painel de Recuperação</strong> (<code>app/painel.html</code>): abre o diagnóstico salvo, recebe os números do mês e mostra antes × depois, % da meta, acumulado e bônus só sobre o que é atribuível. Cobre a recorrência.</p>
+<p>Kit comercial em <a href="kit-comercial/"><code>kit-comercial/</code></a>: abordagem, preço, <strong>gerador de proposta</strong> (botão "Gerar proposta" no Raio-X), <strong>contrato</strong> e <strong>termo LGPD</strong> (modelos para o Brasil — revise com advogado).</p>
+<h2>O que tem aqui</h2>
+<table>
+<tr><th>Pasta</th><th>Conteúdo</th></tr>
+<tr><th>`app/`</th><th>Raio-X (`index.html`), Caçador (`cacador.html`) e Painel de Recuperação (`painel.html`) — interface em PT, EN e ES</th></tr>
+<tr><th>`coletor/`</th><th>Scripts de lista de leads: CNPJ, OpenStreetMap, sites</th></tr>
+<tr><th>`setores/`</th><th>Pacotes de setor: perguntas, fórmulas, % recuperável, como medir, receitas</th></tr>
+<tr><th>`docs/ANALISE.md`</th><th>Análise profunda da tese, com números e fontes</th></tr>
+<tr><th>`docs/ARQUITETURA.md`</th><th>Como o sistema é montado, formato do pacote e roteiro</th></tr>
+<tr><th>`docs/modulos/`</th><th>Receitas: Cardápio Vivo, Ganho e retenção de clientes, Cobrança e pagamentos, Marketing local e comunidade, 100% canal próprio</th></tr>
+<tr><th>`docs/TERMOS.md`</th><th>O que os termos do Google, Instagram, iFood, Rappi, Keeta e a LGPD permitem</th></tr>
+<tr><th>`docs/ALTERNATIVAS-ABERTAS.md`</th><th>Peças de código aberto verificadas (licença, atividade, risco)</th></tr>
+<tr><th>`docs/origem/`</th><th>Os dois textos que deram origem ao projeto</th></tr>
+<tr><th>`kit-comercial/`</th><th>Abordagem, objeções, precificação</th></tr>
+<tr><th>`tests/`</th><th>Testes do motor e da interface</th></tr>
+</table>
+<h2>Os 11 vazamentos do pacote restaurante</h2>
+<p>Marketplace cobrando de novo por cliente que já é seu · taxas de cartão · antecipação e conciliação · juros e multas · clientes que não voltam · ticket médio baixo · desperdício · compras sem cotação · cardápio vendendo o que dá menos lucro · equipe presa em tarefa repetitiva · anúncio pagando por quem já é cliente.</p>
+<h2>Testes</h2>
+<pre>
+npm test                       # motores (Raio-X e Caçador) + coletor, sem rede
+NODE_PATH=&lt;pasta&gt;/node_modules npm run test:ui   # interface em file://, desktop e celular (precisa de playwright)
+</pre>
+<h2>Outro setor ou outro país</h2>
+<p>Copie <code>setores/restaurante.js</code>, troque <code>id</code>, <code>mercado</code> e os dados. Outro idioma é outro <strong>mercado</strong>: espanhol = América Latina, inglês = modelo global — cada um com plataformas, pagamentos e referências próprias. Ver <a href="docs/ARQUITETURA.md#mercados">ARQUITETURA.md</a>.</p>
+<h2>Privacidade</h2>
+<p>Nada sai do navegador. Os números do cliente ficam no rascunho local e no <code>.json</code> que você salvar.</p>
+<p>---</p>
+<p>Projeto aberto da <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a> · licença <a href="LICENSE">MIT</a> · versão 0.8.1</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-raio-x-margem">arckhe-raio-x-margem</a></div>
+</body>
+</html>
