@@ -37,7 +37,7 @@ bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba --limite 30 
 
 Registry collectors currently cover Brazil; elsewhere start from OpenStreetMap (`coletor/osm.py`) plus a CSV export from your local registry.
 
-**Google Maps, Instagram, delivery apps and booking sites could be scraped — the kit does not**, because their terms forbid it and the risk falls on you and your client. Each source has an alternative route (owner's own data, official registries, indirect signals, official APIs, assisted checks): **[docs/en/FONTES-E-LIMITES.md](docs/en/FONTES-E-LIMITES.md)** · in the guide: [Sources and limits](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/en/#fontes).
+**Google Maps, Instagram, delivery apps and booking sites could be scraped — the kit does not**, because their terms forbid it and the risk falls on you and your client. Each source has an alternative route (owner's own data, official registries, indirect signals, official APIs, assisted checks): **[docs/en/FONTES-E-LIMITES.md](docs/en/FONTES-E-LIMITES.md)** · in the guide: [Sources and limits](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/en/#fontes/).
 
 ## How to use it with a client (6 steps)
 

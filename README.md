@@ -28,7 +28,7 @@ python3 coletor/servidor.py          # tela em http://127.0.0.1:8790/app/coletar
 bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba --bairro Batel --limite 30 --ia claude
 ```
 
-**Daria para raspar Google Maps, Instagram, apps de delivery e sites de reserva — o kit não raspa**, porque os termos proíbem e o risco cai em você e no cliente. Para cada fonte há um caminho alternativo (dado do dono, cadastro oficial, sinal indireto, API oficial, conferência assistida): **[docs/FONTES-E-LIMITES.md](docs/FONTES-E-LIMITES.md)** · no guia: [Fontes e limites](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/#fontes).
+**Daria para raspar Google Maps, Instagram, apps de delivery e sites de reserva — o kit não raspa**, porque os termos proíbem e o risco cai em você e no cliente. Para cada fonte há um caminho alternativo (dado do dono, cadastro oficial, sinal indireto, API oficial, conferência assistida): **[docs/FONTES-E-LIMITES.md](docs/FONTES-E-LIMITES.md)** · no guia: [Fontes e limites](https://linnoff88-dev.github.io/arckhe-raio-x-margem/guia/#fontes/).
 
 ## Como usar num cliente (6 passos)
 
@@ -78,4 +78,4 @@ Nada sai do navegador. Os números do cliente ficam no rascunho local e no `.jso
 
 ---
 
-Projeto aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-raio-x-margem) · licença [MIT](LICENSE) · versão 0.8.1
+Projeto aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-raio-x-margem/) · licença [MIT](LICENSE) · versão 0.8.1
